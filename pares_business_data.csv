@@ -1,0 +1,1201 @@
+transaction_id,customer_name,branch,order_type,menu_item,payment_method,staff_name,quantity,unit_price,total_amount,order_date,serving_time
+TXN-00001,Miguel Lopez,Caloocan,Take-Out,Pares w/ Mami,GrabFood,Ate Liza,1,120,120,15/10/2024,5:45:05
+TXN-00002,Carla Reyes,Quezon City,Dine-In,Softdrinks,GCash,Ate Nena,1,30,30,17/08/2024,13:47:20
+TXN-00003,Isabel Mendoza,Marikina,Drive-Thru,Softdrinks,GCash,Ate Maria,5,30,150,11/01/2024,13:19:59
+TXN-00004,Rowena Santos,Pasig,Take-Out,Pares Special,GrabFood,Kuya Joel,3,150,450,10/11/2024,14:26:19
+TXN-00005,Carlos Ong,Pasay,Dine-In,Kikiam,Cash,Kuya Joel,3,25,75,01/03/2024,15:10:26
+TXN-00006,Sofia Manalo,Pasay,Dine-In,Pares w/ Mami,GrabFood,Ate Maria,3,120,360,25/11/2024,9:13:12
+TXN-00007,Eduardo Cruz,Mandaluyong,Delivery,Softdrinks,GrabFood,Ate Cora,1,30,30,24/12/2024,10:24:57
+TXN-00008,Ronnie Cruz,Quezon City,Take-Out,Kikiam,Maya,Ate Liza,5,25,125,15/03/2024,22:15:34
+TXN-00009,Miguel Hernandez,Marikina,Delivery,Beef Mami,GCash,Ate Grace,1,90,90,27/05/2024,21:01:59
+TXN-00010,Miguel Lim,Marikina,Dine-In,Kikiam,Food Panda,Kuya Rico,2,25,50,17/09/2024,12:29:07
+TXN-00011,Marco Aquino,Pasay,Take-Out,Softdrinks,GrabFood,Ate Grace,2,30,60,04/03/2024,17:01:17
+TXN-00012,Maria Sy,Pasay,Drive-Thru,Pares,Maya,Ate Liza,2,85,170,15/11/2024,9:45:19
+TXN-00013,Ronnie Villanueva,Caloocan,Drive-Thru,Beef Mami,Credit Card,Ate Maria,5,90,450,06/12/2024,14:20:17
+TXN-00014,Elena Tan,Mandaluyong,Delivery,Pares w/ Rice,GrabFood,Ate Cora,3,105,315,24/02/2024,11:26:56
+TXN-00015,Sofia Lopez,Caloocan,Drive-Thru,Pares Bilao,Cash,Mang Tomas,5,450,2250,04/06/2024,8:40:57
+TXN-00016,Rosa Sy,Marikina,Drive-Thru,Pares w/ Mami,Food Panda,Ate Liza,2,120,240,31/08/2024,22:13:15
+TXN-00017,Marco Navarro,Pasay,Dine-In,Pares Bilao,GrabFood,Ate Liza,4,450,1800,19/08/2024,16:04:57
+TXN-00018,Bernard Villanueva,Quezon City,Delivery,Softdrinks,Credit Card,Kuya Rico,3,30,90,25/10/2024,17:51:33
+TXN-00019,Arnold Tan,Pasay,Take-Out,Extra Rice,Food Panda,Ate Liza,1,15,15,07/10/2024,16:23:08
+TXN-00020,Carlos Torres,Pasay,Take-Out,Siopao,Food Panda,Mang Rudy,5,35,175,24/08/2024,18:00:49
+TXN-00021,Nina Santos,Quezon City,Delivery,Pares,Maya,Ate Nena,5,85,425,06/05/2024,3:21:12
+TXN-00022,Felix Cruz,Quezon City,Drive-Thru,Pares,Cash,Mang Rudy,2,85,170,07/12/2024,5:38:33
+TXN-00023,Nina Soriano,Caloocan,Delivery,Pares w/ Rice,Food Panda,Ate Cora,2,105,210,13/09/2024,11:19:24
+TXN-00024,Isabel Ong,Marikina,Take-Out,Pares Bilao,GrabFood,Mang Ben,2,450,900,27/12/2024,0:06:04
+TXN-00025,Arnold Navarro,Taguig,Dine-In,Pares Bilao,GCash,Ate Nena,3,450,1350,19/06/2024,9:23:19
+TXN-00026,Felix Soriano,Caloocan,Take-Out,Pares w/ Mami,Cash,Ate Liza,3,120,360,09/01/2024,10:03:12
+TXN-00027,Arnold Reyes,Pasig,Delivery,Pares,Cash,Mang Rudy,2,85,170,27/01/2024,10:12:59
+TXN-00028,Nina Mendoza,Mandaluyong,Take-Out,Beef Mami,GrabFood,Ate Cora,3,90,270,17/09/2024,1:19:29
+TXN-00029,Maricel Pascual,Pasig,Drive-Thru,Pares Special,GCash,Ate Liza,4,150,600,04/04/2024,14:53:54
+TXN-00030,Carla Dela Cruz,Taguig,Dine-In,Pares w/ Mami,GrabFood,Ate Liza,4,120,480,17/05/2024,20:17:33
+TXN-00031,Ramon Sy,Pasig,Dine-In,Pares,GCash,Ate Nena,4,85,340,10/10/2024,1:26:33
+TXN-00032,Pedro Dela Cruz,Caloocan,Delivery,Beef Mami,Credit Card,Ate Nena,5,90,450,23/06/2024,11:22:52
+TXN-00033,Rowena Chan,Mandaluyong,Dine-In,Pares w/ Mami,Cash,Mang Rudy,4,120,480,10/11/2024,1:18:47
+TXN-00034,Dante Chan,Caloocan,Take-Out,Pares,Credit Card,Ate Maria,1,85,85,26/12/2024,0:21:57
+TXN-00035,Eduardo Chua,Quezon City,Take-Out,Extra Rice,Credit Card,Mang Tomas,2,15,30,02/12/2024,1:07:32
+TXN-00036,Maricel Sy,Taguig,Delivery,Pares Bilao,Credit Card,Mang Rudy,3,450,1350,26/12/2024,1:46:27
+TXN-00037,Luisa Mendoza,Quezon City,Dine-In,Extra Rice,GrabFood,Ate Grace,2,15,30,14/03/2024,23:58:35
+TXN-00038,Nina Navarro,Pasig,Take-Out,Pares,Cash,Mang Rudy,1,85,85,15/08/2024,2:55:47
+TXN-00039,Clara Cruz,Marikina,Take-Out,Pares w/ Mami,Credit Card,Ate Liza,2,120,240,27/01/2024,20:39:54
+TXN-00040,Clara Reyes,Mandaluyong,Dine-In,Pares Special,Credit Card,Ate Cora,2,150,300,13/08/2024,1:55:00
+TXN-00041,Gina Ramos,Caloocan,Delivery,Pares Special,GCash,Mang Ben,5,150,750,03/05/2024,2:46:50
+TXN-00042,Bernard Bautista,Taguig,Delivery,Pares Bilao,Cash,Mang Tomas,2,450,900,18/09/2024,2:36:23
+TXN-00043,Ana Cruz,Mandaluyong,Take-Out,Extra Rice,Food Panda,Mang Ben,5,15,75,06/08/2024,21:28:51
+TXN-00044,Jose Chua,Caloocan,Delivery,Pares w/ Rice,Maya,Kuya Rico,3,105,315,08/12/2024,8:14:57
+TXN-00045,Luisa Manalo,Pasig,Dine-In,Extra Rice,GrabFood,Mang Rudy,5,15,75,30/09/2024,11:28:02
+TXN-00046,Arnold Torres,Pasay,Dine-In,Siopao,Cash,Mang Rudy,1,35,35,30/12/2024,21:27:42
+TXN-00047,Clara Mendoza,Marikina,Delivery,Pares w/ Rice,GCash,Mang Ben,3,105,315,19/04/2024,16:09:31
+TXN-00048,Arnold Go,Pasig,Dine-In,Softdrinks,Cash,Kuya Joel,4,30,120,07/04/2024,18:37:10
+TXN-00049,Ramon Ong,Caloocan,Delivery,Siopao,GCash,Ate Maria,1,35,35,02/01/2024,15:02:53
+TXN-00050,Juan Garcia,Quezon City,Take-Out,Softdrinks,Food Panda,Mang Tomas,4,30,120,06/08/2024,2:01:51
+TXN-00051,Pedro Dela Cruz,Caloocan,Dine-In,Kikiam,Maya,Ate Grace,5,25,125,02/08/2024,19:54:25
+TXN-00052,Sheila Lopez,Marikina,Dine-In,Pares,Maya,Mang Rudy,3,85,255,22/03/2024,20:03:18
+TXN-00053,Pedro Go,Caloocan,Take-Out,Pares Bilao,GCash,Kuya Joel,5,450,2250,18/10/2024,7:38:15
+TXN-00054,Gina Villanueva,Pasig,Drive-Thru,Pares,GrabFood,Ate Nena,2,85,170,13/10/2024,7:16:42
+TXN-00055,Ronnie Garcia,Taguig,Dine-In,Siopao,Credit Card,Ate Nena,2,35,70,02/11/2024,0:51:44
+TXN-00056,Luisa Co,Pasig,Take-Out,Beef Mami,GCash,Mang Tomas,4,90,360,16/05/2024,1:03:09
+TXN-00057,Miguel Chan,Quezon City,Delivery,Beef Mami,Maya,Mang Rudy,4,90,360,07/05/2024,17:37:23
+TXN-00058,Juan Garcia,Pasay,Take-Out,Pares Bilao,Food Panda,Mang Ben,5,450,2250,08/05/2024,20:32:25
+TXN-00059,Carla Castillo,Marikina,Delivery,Pares,Credit Card,Ate Cora,1,85,85,19/08/2024,22:26:49
+TXN-00060,Arnold Aguilar,Caloocan,Delivery,Softdrinks,Cash,Kuya Joel,1,30,30,29/05/2024,20:16:53
+TXN-00061,Maricel Soriano,Marikina,Take-Out,Pares,Maya,Kuya Joel,5,85,425,25/12/2024,16:59:08
+TXN-00062,Ramon Domingo,Pasig,Dine-In,Pares w/ Mami,GrabFood,Mang Ben,3,120,360,30/08/2024,6:13:45
+TXN-00063,Carla Villanueva,Taguig,Delivery,Softdrinks,Food Panda,Kuya Rico,3,30,90,16/09/2024,5:53:32
+TXN-00064,Eduardo Domingo,Marikina,Take-Out,Beef Mami,Food Panda,Ate Cora,4,90,360,15/09/2024,11:35:29
+TXN-00065,Efren Santos,Pasay,Delivery,Siopao,GCash,Kuya Joel,4,35,140,01/08/2024,1:08:41
+TXN-00066,Ramon Hernandez,Taguig,Drive-Thru,Pares Special,GrabFood,Ate Nena,5,150,750,11/09/2024,12:17:55
+TXN-00067,Arnold Sy,Marikina,Take-Out,Softdrinks,GrabFood,Ate Liza,4,30,120,04/11/2024,12:09:00
+TXN-00068,Bernard Manalo,Pasay,Dine-In,Siopao,GCash,Mang Ben,5,35,175,15/09/2024,1:33:58
+TXN-00069,Juan Reyes,Caloocan,Drive-Thru,Beef Mami,Food Panda,Ate Liza,2,90,180,27/02/2024,11:26:18
+TXN-00070,Bernard Aguilar,Caloocan,Drive-Thru,Extra Rice,Credit Card,Kuya Joel,4,15,60,10/12/2024,9:23:40
+TXN-00071,Ronnie Santos,Pasig,Dine-In,Beef Mami,Credit Card,Ate Nena,2,90,180,12/09/2024,0:54:13
+TXN-00072,Maria Soriano,Caloocan,Dine-In,Pares w/ Rice,Credit Card,Kuya Rico,5,105,525,29/06/2024,15:55:07
+TXN-00073,Clara Villanueva,Pasig,Drive-Thru,Extra Rice,Food Panda,Mang Rudy,5,15,75,05/08/2024,7:33:40
+TXN-00074,Arnold Flores,Marikina,Drive-Thru,Pares Bilao,Credit Card,Mang Ben,5,450,2250,22/06/2024,10:12:57
+TXN-00075,Dante Navarro,Taguig,Take-Out,Beef Mami,Maya,Ate Maria,3,90,270,24/10/2024,15:54:03
+TXN-00076,Miguel Villanueva,Pasay,Dine-In,Pares w/ Mami,GCash,Kuya Rico,3,120,360,01/04/2024,7:38:18
+TXN-00077,Pedro Lim,Caloocan,Dine-In,Beef Mami,Credit Card,Kuya Joel,4,90,360,26/09/2024,18:04:51
+TXN-00078,Carla Reyes,Caloocan,Drive-Thru,Kikiam,Credit Card,Ate Cora,5,25,125,30/06/2024,4:43:45
+TXN-00079,Nina Santos,Pasay,Delivery,Pares,Credit Card,Kuya Joel,5,85,425,27/05/2024,23:24:29
+TXN-00080,Clara Chua,Caloocan,Drive-Thru,Softdrinks,GCash,Mang Ben,5,30,150,06/11/2024,21:18:42
+TXN-00081,Eduardo Villanueva,Marikina,Drive-Thru,Pares Bilao,GrabFood,Kuya Rico,4,450,1800,12/01/2024,12:31:51
+TXN-00082,Isabel Santos,Taguig,Dine-In,Extra Rice,Cash,Kuya Joel,2,15,30,29/08/2024,21:51:18
+TXN-00083,Maria Ramos,Taguig,Delivery,Pares w/ Rice,GCash,Ate Maria,4,105,420,11/03/2024,19:50:14
+TXN-00084,Arnold Aquino,Pasay,Drive-Thru,Kikiam,Maya,Ate Liza,3,25,75,22/10/2024,21:10:30
+TXN-00085,Isabel Reyes,Pasay,Take-Out,Extra Rice,GrabFood,Ate Liza,1,15,15,18/10/2024,3:24:43
+TXN-00086,Carlos Co,Quezon City,Take-Out,Pares,GCash,Kuya Rico,1,85,85,06/04/2024,6:50:50
+TXN-00087,Carlos Hernandez,Marikina,Delivery,Extra Rice,Maya,Kuya Rico,1,15,15,07/08/2024,6:34:38
+TXN-00088,Ronnie Garcia,Pasig,Take-Out,Pares Special,Maya,Ate Liza,5,150,750,17/10/2024,17:10:20
+TXN-00089,Luisa Aguilar,Marikina,Drive-Thru,Pares Special,Credit Card,Ate Nena,1,150,150,26/12/2024,23:51:21
+TXN-00090,Efren Salazar,Caloocan,Dine-In,Pares w/ Mami,GrabFood,Mang Ben,5,120,600,25/09/2024,10:59:34
+TXN-00091,Felix Sy,Quezon City,Delivery,Pares Special,Food Panda,Kuya Joel,1,150,150,05/11/2024,11:22:31
+TXN-00092,Bernard Villanueva,Quezon City,Drive-Thru,Kikiam,Credit Card,Ate Liza,1,25,25,15/07/2024,17:53:46
+TXN-00093,Arnold Co,Taguig,Take-Out,Pares Bilao,Credit Card,Kuya Rico,3,450,1350,04/09/2024,2:04:57
+TXN-00094,Maricel Go,Mandaluyong,Drive-Thru,Softdrinks,Credit Card,Kuya Joel,3,30,90,27/08/2024,10:43:09
+TXN-00095,Rowena Lopez,Pasig,Dine-In,Pares Special,Maya,Ate Maria,3,150,450,05/05/2024,10:05:47
+TXN-00096,Clara Domingo,Taguig,Delivery,Beef Mami,Cash,Ate Maria,4,90,360,09/08/2024,13:23:01
+TXN-00097,Carlos Castillo,Pasig,Delivery,Kikiam,Maya,Mang Ben,2,25,50,08/07/2024,14:17:41
+TXN-00098,Juan Navarro,Caloocan,Dine-In,Pares Special,GCash,Kuya Joel,3,150,450,04/08/2024,2:20:52
+TXN-00099,Elena Lim,Taguig,Drive-Thru,Extra Rice,Credit Card,Mang Tomas,5,15,75,21/10/2024,16:36:24
+TXN-00100,Eduardo Lim,Caloocan,Delivery,Pares w/ Mami,GrabFood,Ate Cora,3,120,360,27/03/2024,7:25:41
+TXN-00101,Diego Castillo,Taguig,Delivery,Kikiam,Maya,Ate Maria,4,25,100,03/08/2024,4:44:30
+TXN-00102,Elena Garcia,Marikina,Take-Out,Siopao,Maya,Ate Liza,3,35,105,07/04/2024,21:15:07
+TXN-00103,Carlos Tan,Taguig,Delivery,Softdrinks,GrabFood,Ate Cora,2,30,60,15/03/2024,15:17:28
+TXN-00104,Ana Co,Caloocan,Delivery,Softdrinks,GCash,Ate Grace,5,30,150,20/04/2024,3:44:20
+TXN-00105,Ronnie Soriano,Caloocan,Delivery,Pares w/ Rice,Cash,Mang Tomas,3,105,315,06/01/2024,17:52:20
+TXN-00106,Pedro Salazar,Pasig,Drive-Thru,Softdrinks,Cash,Mang Tomas,3,30,90,28/09/2024,2:24:04
+TXN-00107,Nina Hernandez,Pasay,Take-Out,Pares Special,Cash,Mang Ben,3,150,450,01/07/2024,13:05:47
+TXN-00108,Jose Aquino,Taguig,Dine-In,Extra Rice,Food Panda,Mang Tomas,1,15,15,15/11/2024,12:40:23
+TXN-00109,Felix Bautista,Quezon City,Take-Out,Pares w/ Rice,Cash,Mang Rudy,2,105,210,11/11/2024,6:23:31
+TXN-00110,Maricel Manalo,Caloocan,Drive-Thru,Pares Bilao,Credit Card,Ate Maria,5,450,2250,19/08/2024,18:18:17
+TXN-00111,Luisa Aguilar,Mandaluyong,Dine-In,Siopao,Food Panda,Ate Liza,5,35,175,15/06/2024,18:59:01
+TXN-00112,Sheila Cruz,Caloocan,Take-Out,Beef Mami,GCash,Mang Rudy,2,90,180,13/04/2024,0:40:50
+TXN-00113,Carla Hernandez,Marikina,Drive-Thru,Pares w/ Mami,Maya,Mang Tomas,2,120,240,02/01/2024,6:56:22
+TXN-00114,Luisa Lim,Pasig,Drive-Thru,Beef Mami,Cash,Ate Nena,3,90,270,01/10/2024,19:18:21
+TXN-00115,Maricel Go,Caloocan,Drive-Thru,Siopao,Cash,Mang Rudy,5,35,175,14/09/2024,0:40:21
+TXN-00116,Miguel Co,Caloocan,Dine-In,Beef Mami,Cash,Kuya Rico,2,90,180,19/12/2024,1:00:30
+TXN-00117,Efren Aguilar,Pasay,Drive-Thru,Siopao,Cash,Ate Maria,5,35,175,18/10/2024,2:47:30
+TXN-00118,Diego Soriano,Taguig,Drive-Thru,Siopao,Cash,Ate Cora,4,35,140,15/04/2024,23:31:06
+TXN-00119,Ramon Manalo,Pasay,Dine-In,Pares,Cash,Ate Nena,4,85,340,12/10/2024,12:21:08
+TXN-00120,Dante Domingo,Pasig,Delivery,Pares Special,Food Panda,Mang Tomas,5,150,750,09/01/2024,7:21:41
+TXN-00121,Bernard Hernandez,Pasay,Take-Out,Pares w/ Rice,Food Panda,Kuya Joel,4,105,420,20/07/2024,19:05:36
+TXN-00122,Sofia Dela Cruz,Pasay,Delivery,Extra Rice,GrabFood,Ate Liza,1,15,15,01/07/2024,18:48:51
+TXN-00123,Ronnie Pascual,Pasay,Drive-Thru,Pares w/ Rice,Food Panda,Mang Tomas,3,105,315,09/06/2024,2:48:37
+TXN-00124,Miguel Villanueva,Quezon City,Drive-Thru,Extra Rice,Food Panda,Mang Tomas,1,15,15,02/05/2024,9:30:44
+TXN-00125,Maria Mendoza,Mandaluyong,Delivery,Softdrinks,Food Panda,Ate Maria,4,30,120,09/06/2024,17:44:47
+TXN-00126,Miguel Soriano,Caloocan,Delivery,Extra Rice,Credit Card,Ate Maria,1,15,15,20/03/2024,7:18:01
+TXN-00127,Clara Sy,Caloocan,Take-Out,Pares w/ Mami,Maya,Mang Rudy,1,120,120,01/09/2024,22:13:59
+TXN-00128,Jose Lopez,Pasig,Dine-In,Pares,Credit Card,Ate Liza,5,85,425,07/06/2024,16:44:55
+TXN-00129,Ronnie Bautista,Mandaluyong,Delivery,Pares w/ Rice,Credit Card,Ate Maria,4,105,420,28/12/2024,10:57:23
+TXN-00130,Isabel Torres,Taguig,Take-Out,Extra Rice,Food Panda,Mang Rudy,2,15,30,26/06/2024,15:33:30
+TXN-00131,Dante Sy,Pasig,Drive-Thru,Pares w/ Rice,Maya,Mang Rudy,1,105,105,17/04/2024,12:48:44
+TXN-00132,Lourdes Bautista,Pasig,Drive-Thru,Siopao,GCash,Ate Maria,1,35,35,20/04/2024,2:15:01
+TXN-00133,Ramon Soriano,Pasig,Drive-Thru,Softdrinks,Credit Card,Ate Grace,4,30,120,14/05/2024,6:47:17
+TXN-00134,Eduardo Lopez,Pasig,Drive-Thru,Beef Mami,Cash,Ate Grace,2,90,180,10/08/2024,7:32:25
+TXN-00135,Sheila Sy,Pasig,Take-Out,Extra Rice,Credit Card,Mang Tomas,4,15,60,30/05/2024,4:30:53
+TXN-00136,Ramon Chan,Quezon City,Drive-Thru,Pares w/ Rice,Cash,Mang Rudy,5,105,525,17/08/2024,10:52:49
+TXN-00137,Pedro Dela Cruz,Pasig,Take-Out,Extra Rice,Cash,Ate Maria,1,15,15,07/10/2024,19:39:52
+TXN-00138,Ronnie Aquino,Marikina,Dine-In,Siopao,Maya,Mang Rudy,3,35,105,30/08/2024,7:11:55
+TXN-00139,Ronnie Chua,Pasig,Drive-Thru,Pares Bilao,Food Panda,Mang Tomas,3,450,1350,31/08/2024,16:11:30
+TXN-00140,Bernard Domingo,Pasay,Take-Out,Pares Special,GrabFood,Ate Liza,1,150,150,01/04/2024,10:13:02
+TXN-00141,Bernard Lim,Pasig,Dine-In,Pares Bilao,Credit Card,Kuya Rico,1,450,450,22/10/2024,13:09:33
+TXN-00142,Ramon Sy,Quezon City,Delivery,Siopao,Maya,Ate Grace,1,35,35,19/01/2024,2:40:00
+TXN-00143,Diego Dela Cruz,Mandaluyong,Take-Out,Pares Bilao,GCash,Kuya Rico,2,450,900,05/04/2024,2:05:06
+TXN-00144,Eduardo Manalo,Marikina,Take-Out,Pares w/ Mami,Credit Card,Ate Cora,5,120,600,04/12/2024,10:48:48
+TXN-00145,Bernard Ramos,Taguig,Delivery,Pares w/ Rice,GrabFood,Mang Tomas,2,105,210,28/06/2024,8:13:43
+TXN-00146,Isabel Flores,Quezon City,Drive-Thru,Extra Rice,Maya,Ate Cora,3,15,45,20/09/2024,9:47:28
+TXN-00147,Miguel Hernandez,Pasig,Delivery,Siopao,GCash,Kuya Joel,4,35,140,25/09/2024,8:11:17
+TXN-00148,Eduardo Aguilar,Pasay,Delivery,Extra Rice,GrabFood,Mang Ben,1,15,15,02/04/2024,8:55:02
+TXN-00149,Juan Aguilar,Pasig,Dine-In,Pares,Food Panda,Ate Maria,4,85,340,16/04/2024,20:20:33
+TXN-00150,Maricel Castillo,Caloocan,Take-Out,Siopao,Food Panda,Mang Ben,2,35,70,24/08/2024,0:15:21
+TXN-00151,Bernard Salazar,Quezon City,Delivery,Pares w/ Rice,Credit Card,Mang Tomas,1,105,105,17/12/2024,2:19:58
+TXN-00152,Pedro Cruz,Pasay,Delivery,Pares Special,GrabFood,Kuya Joel,3,150,450,11/10/2024,16:05:16
+TXN-00153,Maricel Soriano,Pasay,Delivery,Pares w/ Rice,GCash,Mang Ben,2,105,210,21/02/2024,13:49:06
+TXN-00154,Rowena Villanueva,Pasig,Dine-In,Extra Rice,Credit Card,Ate Liza,3,15,45,17/10/2024,4:26:14
+TXN-00155,Sheila Tan,Marikina,Drive-Thru,Pares w/ Rice,Food Panda,Ate Grace,2,105,210,30/11/2024,7:05:29
+TXN-00156,Miguel Soriano,Quezon City,Drive-Thru,Pares w/ Mami,Maya,Mang Ben,4,120,480,06/01/2024,15:43:52
+TXN-00157,Bernard Castillo,Quezon City,Take-Out,Pares Special,Credit Card,Mang Tomas,4,150,600,15/11/2024,15:29:05
+TXN-00158,Gina Manalo,Caloocan,Dine-In,Pares Special,GrabFood,Ate Maria,5,150,750,07/05/2024,15:14:24
+TXN-00159,Pedro Reyes,Quezon City,Delivery,Siopao,Credit Card,Ate Liza,4,35,140,15/02/2024,13:29:54
+TXN-00160,Isabel Torres,Taguig,Drive-Thru,Pares w/ Mami,Maya,Mang Rudy,2,120,240,10/12/2024,19:51:22
+TXN-00161,Lourdes Torres,Taguig,Dine-In,Pares Bilao,Credit Card,Ate Cora,5,450,2250,15/10/2024,12:26:55
+TXN-00162,Ronnie Castillo,Caloocan,Drive-Thru,Pares Bilao,Credit Card,Ate Nena,3,450,1350,13/01/2024,22:56:16
+TXN-00163,Sofia Soriano,Marikina,Delivery,Kikiam,Cash,Kuya Joel,1,25,25,23/09/2024,13:00:11
+TXN-00164,Rowena Co,Taguig,Dine-In,Siopao,GrabFood,Ate Nena,2,35,70,17/02/2024,16:36:39
+TXN-00165,Maricel Villanueva,Caloocan,Take-Out,Pares Special,Food Panda,Ate Nena,1,150,150,20/01/2024,21:25:33
+TXN-00166,Felix Mendoza,Pasig,Take-Out,Pares w/ Mami,Maya,Kuya Rico,5,120,600,21/03/2024,16:50:47
+TXN-00167,Rowena Torres,Caloocan,Delivery,Pares Special,GCash,Ate Liza,1,150,150,17/04/2024,22:23:19
+TXN-00168,Sofia Sy,Pasig,Take-Out,Pares,Food Panda,Ate Grace,2,85,170,07/01/2024,0:30:29
+TXN-00169,Maria Torres,Marikina,Drive-Thru,Pares,Food Panda,Ate Liza,2,85,170,13/04/2024,7:24:16
+TXN-00170,Dante Castillo,Mandaluyong,Dine-In,Pares w/ Mami,Credit Card,Mang Rudy,4,120,480,23/06/2024,8:13:40
+TXN-00171,Lourdes Sy,Pasig,Delivery,Beef Mami,Credit Card,Mang Tomas,5,90,450,18/01/2024,2:11:29
+TXN-00172,Eduardo Dela Cruz,Marikina,Dine-In,Pares,Credit Card,Ate Maria,4,85,340,25/11/2024,7:23:41
+TXN-00173,Clara Torres,Quezon City,Take-Out,Pares w/ Mami,Maya,Ate Cora,1,120,120,05/05/2024,8:17:59
+TXN-00174,Ramon Aquino,Mandaluyong,Delivery,Pares Special,Credit Card,Mang Rudy,5,150,750,03/10/2024,19:44:42
+TXN-00175,Maricel Lim,Quezon City,Take-Out,Pares Special,Credit Card,Ate Maria,4,150,600,08/02/2024,18:24:36
+TXN-00176,Efren Hernandez,Taguig,Drive-Thru,Beef Mami,GrabFood,Ate Liza,4,90,360,11/05/2024,21:04:17
+TXN-00177,Sheila Ramos,Pasay,Take-Out,Kikiam,GrabFood,Ate Maria,4,25,100,01/05/2024,14:55:50
+TXN-00178,Jose Cruz,Taguig,Dine-In,Pares w/ Mami,GrabFood,Ate Grace,1,120,120,19/11/2024,6:40:33
+TXN-00179,Felix Soriano,Mandaluyong,Delivery,Pares w/ Rice,GrabFood,Ate Liza,5,105,525,24/01/2024,13:03:47
+TXN-00180,Sheila Ong,Taguig,Dine-In,Pares Bilao,Maya,Ate Cora,3,450,1350,05/12/2024,12:36:39
+TXN-00181,Felix Navarro,Caloocan,Take-Out,Siopao,GrabFood,Ate Maria,3,35,105,10/02/2024,11:37:38
+TXN-00182,Rowena Soriano,Pasay,Dine-In,Beef Mami,Maya,Ate Cora,1,90,90,16/05/2024,5:17:56
+TXN-00183,Isabel Ong,Pasig,Dine-In,Beef Mami,Food Panda,Mang Ben,4,90,360,24/11/2024,11:25:01
+TXN-00184,Ronnie Ong,Pasay,Delivery,Pares,Maya,Mang Tomas,2,85,170,16/04/2024,9:03:52
+TXN-00185,Sheila Aquino,Quezon City,Take-Out,Pares w/ Rice,GrabFood,Mang Tomas,2,105,210,08/08/2024,4:29:42
+TXN-00186,Eduardo Dela Cruz,Taguig,Delivery,Pares w/ Mami,GCash,Ate Grace,5,120,600,24/03/2024,19:11:01
+TXN-00187,Felix Manalo,Quezon City,Dine-In,Siopao,GCash,Kuya Rico,3,35,105,28/10/2024,22:37:57
+TXN-00188,Jose Ramos,Taguig,Drive-Thru,Pares Special,Credit Card,Ate Cora,1,150,150,18/09/2024,23:50:37
+TXN-00189,Carlos Ong,Mandaluyong,Dine-In,Extra Rice,Maya,Kuya Joel,4,15,60,16/04/2024,8:05:58
+TXN-00190,Sheila Aguilar,Taguig,Delivery,Pares w/ Mami,Cash,Ate Nena,3,120,360,20/09/2024,15:26:56
+TXN-00191,Juan Mendoza,Pasay,Take-Out,Pares Bilao,GCash,Mang Ben,5,450,2250,22/01/2024,12:36:17
+TXN-00192,Juan Pascual,Marikina,Drive-Thru,Siopao,GCash,Kuya Rico,3,35,105,16/02/2024,20:20:06
+TXN-00193,Elena Navarro,Mandaluyong,Delivery,Pares Bilao,Cash,Kuya Joel,5,450,2250,30/09/2024,12:41:29
+TXN-00194,Marco Go,Quezon City,Delivery,Pares,Food Panda,Kuya Joel,4,85,340,08/01/2024,12:41:01
+TXN-00195,Bernard Dela Cruz,Pasay,Dine-In,Pares Special,Credit Card,Mang Tomas,4,150,600,02/10/2024,19:00:34
+TXN-00196,Clara Hernandez,Pasig,Delivery,Kikiam,Cash,Kuya Joel,2,25,50,07/11/2024,10:51:49
+TXN-00197,Felix Aquino,Mandaluyong,Dine-In,Pares w/ Mami,Credit Card,Mang Ben,2,120,240,18/06/2024,10:47:58
+TXN-00198,Dante Flores,Quezon City,Dine-In,Kikiam,Food Panda,Mang Rudy,2,25,50,09/05/2024,14:25:28
+TXN-00199,Lourdes Co,Marikina,Take-Out,Beef Mami,GCash,Ate Liza,3,90,270,16/05/2024,14:29:12
+TXN-00200,Rosa Manalo,Caloocan,Dine-In,Pares w/ Rice,GCash,Ate Maria,3,105,315,17/03/2024,20:42:23
+TXN-00201,Felix Hernandez,Marikina,Delivery,Extra Rice,GrabFood,Ate Grace,5,15,75,22/10/2024,8:34:06
+TXN-00202,Nina Hernandez,Marikina,Delivery,Pares w/ Rice,Maya,Ate Cora,4,105,420,27/01/2024,18:28:26
+TXN-00203,Jose Bautista,Taguig,Drive-Thru,Pares,Cash,Mang Tomas,3,85,255,16/07/2024,6:43:21
+TXN-00204,Bernard Chan,Pasig,Dine-In,Kikiam,Food Panda,Ate Cora,3,25,75,31/01/2024,1:11:05
+TXN-00205,Felix Soriano,Pasig,Dine-In,Softdrinks,Credit Card,Ate Cora,4,30,120,28/06/2024,22:47:06
+TXN-00206,Nina Navarro,Caloocan,Dine-In,Beef Mami,Credit Card,Ate Liza,3,90,270,23/08/2024,5:03:47
+TXN-00207,Bernard Flores,Quezon City,Take-Out,Kikiam,GrabFood,Ate Maria,1,25,25,15/07/2024,4:44:15
+TXN-00208,Clara Flores,Pasay,Delivery,Extra Rice,Maya,Kuya Joel,5,15,75,22/07/2024,6:21:53
+TXN-00209,Clara Reyes,Pasig,Delivery,Pares Bilao,Cash,Ate Grace,3,450,1350,20/09/2024,21:47:07
+TXN-00210,Eduardo Bautista,Pasay,Take-Out,Pares w/ Mami,Maya,Ate Liza,5,120,600,20/09/2024,16:57:13
+TXN-00211,Sofia Bautista,Marikina,Drive-Thru,Pares Special,GCash,Ate Cora,2,150,300,22/12/2024,6:41:46
+TXN-00212,Eduardo Salazar,Pasig,Delivery,Pares w/ Mami,GCash,Mang Rudy,3,120,360,05/08/2024,7:31:52
+TXN-00213,Sofia Santos,Pasay,Delivery,Pares w/ Mami,GCash,Ate Nena,4,120,480,16/07/2024,17:27:22
+TXN-00214,Elena Torres,Caloocan,Dine-In,Kikiam,Maya,Ate Liza,4,25,100,15/03/2024,19:37:06
+TXN-00215,Lourdes Chua,Mandaluyong,Dine-In,Softdrinks,GrabFood,Ate Grace,5,30,150,20/11/2024,13:52:51
+TXN-00216,Eduardo Torres,Caloocan,Take-Out,Pares Special,GrabFood,Ate Cora,2,150,300,20/08/2024,4:44:25
+TXN-00217,Carla Castillo,Marikina,Take-Out,Pares w/ Rice,Credit Card,Ate Cora,4,105,420,18/01/2024,5:14:34
+TXN-00218,Isabel Lopez,Pasay,Drive-Thru,Siopao,GCash,Ate Grace,4,35,140,01/04/2024,3:03:55
+TXN-00219,Dante Bautista,Pasig,Drive-Thru,Pares Special,Food Panda,Mang Rudy,4,150,600,28/06/2024,13:10:09
+TXN-00220,Carlos Sy,Mandaluyong,Take-Out,Pares Bilao,Maya,Mang Tomas,2,450,900,13/11/2024,11:58:41
+TXN-00221,Gina Garcia,Marikina,Dine-In,Extra Rice,Maya,Ate Liza,3,15,45,03/08/2024,14:41:39
+TXN-00222,Arnold Navarro,Caloocan,Drive-Thru,Pares w/ Rice,Cash,Ate Nena,3,105,315,23/06/2024,17:57:31
+TXN-00223,Juan Dela Cruz,Quezon City,Drive-Thru,Extra Rice,Food Panda,Ate Grace,3,15,45,27/12/2024,14:37:37
+TXN-00224,Sofia Lopez,Quezon City,Delivery,Beef Mami,Cash,Ate Grace,4,90,360,01/02/2024,22:37:04
+TXN-00225,Luisa Go,Pasig,Drive-Thru,Pares w/ Rice,GrabFood,Kuya Rico,2,105,210,16/01/2024,3:00:41
+TXN-00226,Juan Chua,Quezon City,Dine-In,Extra Rice,Maya,Ate Nena,4,15,60,27/08/2024,5:27:41
+TXN-00227,Lourdes Manalo,Mandaluyong,Drive-Thru,Pares w/ Rice,Cash,Mang Ben,5,105,525,31/12/2024,9:32:27
+TXN-00228,Maria Lopez,Taguig,Drive-Thru,Beef Mami,Cash,Ate Liza,3,90,270,17/02/2024,13:42:32
+TXN-00229,Juan Salazar,Mandaluyong,Take-Out,Extra Rice,GrabFood,Kuya Rico,5,15,75,27/07/2024,10:23:00
+TXN-00230,Clara Castillo,Caloocan,Drive-Thru,Siopao,GCash,Ate Liza,4,35,140,01/01/2024,20:34:50
+TXN-00231,Diego Soriano,Mandaluyong,Dine-In,Softdrinks,Credit Card,Ate Maria,3,30,90,27/01/2024,12:49:01
+TXN-00232,Miguel Tan,Quezon City,Delivery,Pares,Cash,Ate Grace,4,85,340,25/05/2024,5:25:49
+TXN-00233,Felix Tan,Pasig,Delivery,Beef Mami,GCash,Mang Tomas,1,90,90,26/10/2024,20:54:50
+TXN-00234,Efren Salazar,Caloocan,Drive-Thru,Kikiam,GrabFood,Ate Maria,5,25,125,11/05/2024,17:29:20
+TXN-00235,Ronnie Ong,Taguig,Dine-In,Pares w/ Rice,Maya,Ate Nena,2,105,210,25/01/2024,18:08:22
+TXN-00236,Maria Villanueva,Pasay,Drive-Thru,Pares,Food Panda,Ate Maria,2,85,170,10/12/2024,6:09:53
+TXN-00237,Bernard Mendoza,Pasay,Delivery,Siopao,Cash,Ate Grace,1,35,35,19/10/2024,19:10:48
+TXN-00238,Sofia Dela Cruz,Taguig,Drive-Thru,Siopao,Credit Card,Ate Grace,1,35,35,06/11/2024,16:24:40
+TXN-00239,Nina Castillo,Pasig,Delivery,Pares w/ Rice,Cash,Kuya Joel,4,105,420,26/09/2024,0:32:45
+TXN-00240,Efren Flores,Mandaluyong,Delivery,Pares w/ Mami,Maya,Ate Liza,4,120,480,22/08/2024,5:16:18
+TXN-00241,Luisa Bautista,Taguig,Drive-Thru,Pares w/ Mami,GCash,Ate Maria,3,120,360,13/09/2024,22:12:49
+TXN-00242,Lourdes Chan,Pasay,Drive-Thru,Kikiam,Maya,Mang Tomas,4,25,100,17/01/2024,16:46:43
+TXN-00243,Diego Sy,Marikina,Take-Out,Pares w/ Mami,Cash,Kuya Rico,4,120,480,21/05/2024,8:18:18
+TXN-00244,Pedro Cruz,Caloocan,Delivery,Pares Special,Maya,Kuya Joel,4,150,600,14/01/2024,18:20:59
+TXN-00245,Pedro Domingo,Taguig,Delivery,Pares Special,Maya,Ate Maria,1,150,150,23/08/2024,5:53:33
+TXN-00246,Diego Castillo,Taguig,Delivery,Pares w/ Mami,GrabFood,Mang Ben,5,120,600,23/02/2024,17:24:41
+TXN-00247,Lourdes Flores,Taguig,Drive-Thru,Beef Mami,Food Panda,Ate Liza,1,90,90,11/01/2024,7:31:47
+TXN-00248,Marco Mendoza,Mandaluyong,Delivery,Siopao,GrabFood,Ate Maria,3,35,105,30/09/2024,16:06:28
+TXN-00249,Rowena Cruz,Taguig,Take-Out,Beef Mami,GrabFood,Ate Maria,1,90,90,22/02/2024,23:04:49
+TXN-00250,Sofia Lim,Quezon City,Delivery,Pares w/ Mami,Maya,Kuya Rico,3,120,360,16/09/2024,14:43:04
+TXN-00251,Elena Garcia,Caloocan,Take-Out,Pares w/ Rice,GCash,Ate Maria,3,105,315,16/07/2024,19:56:50
+TXN-00252,Felix Castillo,Taguig,Take-Out,Pares,Food Panda,Ate Liza,3,85,255,03/08/2024,9:51:14
+TXN-00253,Ronnie Tan,Taguig,Drive-Thru,Pares w/ Mami,Credit Card,Ate Cora,3,120,360,03/06/2024,21:07:11
+TXN-00254,Bernard Cruz,Taguig,Drive-Thru,Pares w/ Mami,GrabFood,Mang Rudy,2,120,240,03/05/2024,8:54:43
+TXN-00255,Efren Ong,Mandaluyong,Take-Out,Kikiam,GCash,Kuya Joel,2,25,50,07/12/2024,5:10:54
+TXN-00256,Ana Navarro,Caloocan,Delivery,Softdrinks,GCash,Kuya Rico,1,30,30,19/11/2024,3:07:26
+TXN-00257,Diego Chua,Pasay,Dine-In,Kikiam,Maya,Ate Nena,2,25,50,14/05/2024,15:10:07
+TXN-00258,Bernard Bautista,Mandaluyong,Dine-In,Softdrinks,Food Panda,Kuya Rico,3,30,90,18/02/2024,20:40:18
+TXN-00259,Rosa Domingo,Mandaluyong,Delivery,Pares Special,Food Panda,Mang Tomas,5,150,750,01/03/2024,3:11:41
+TXN-00260,Bernard Ong,Mandaluyong,Delivery,Pares,GrabFood,Ate Nena,1,85,85,18/01/2024,21:44:04
+TXN-00261,Bernard Santos,Taguig,Delivery,Pares Special,GrabFood,Mang Ben,4,150,600,28/08/2024,7:11:17
+TXN-00262,Maricel Domingo,Taguig,Delivery,Extra Rice,Credit Card,Ate Liza,2,15,30,08/11/2024,18:14:13
+TXN-00263,Carla Pascual,Taguig,Take-Out,Pares,Maya,Ate Cora,2,85,170,19/06/2024,23:25:12
+TXN-00264,Ronnie Villanueva,Marikina,Delivery,Pares w/ Rice,Credit Card,Kuya Rico,3,105,315,30/11/2024,19:37:22
+TXN-00265,Ana Villanueva,Caloocan,Drive-Thru,Kikiam,Cash,Mang Ben,5,25,125,06/08/2024,8:58:07
+TXN-00266,Ana Reyes,Pasay,Drive-Thru,Extra Rice,Food Panda,Kuya Joel,2,15,30,24/02/2024,23:04:29
+TXN-00267,Ramon Go,Mandaluyong,Delivery,Beef Mami,GCash,Kuya Rico,2,90,180,12/11/2024,4:09:47
+TXN-00268,Nina Chua,Pasay,Drive-Thru,Extra Rice,Cash,Ate Liza,5,15,75,30/06/2024,13:01:56
+TXN-00269,Elena Mendoza,Mandaluyong,Delivery,Pares Bilao,Cash,Mang Tomas,5,450,2250,26/06/2024,19:41:54
+TXN-00270,Arnold Co,Marikina,Drive-Thru,Siopao,Maya,Mang Rudy,4,35,140,20/08/2024,7:16:42
+TXN-00271,Pedro Chua,Pasay,Delivery,Pares,Credit Card,Ate Grace,1,85,85,16/06/2024,14:32:16
+TXN-00272,Felix Soriano,Caloocan,Delivery,Pares,Food Panda,Mang Ben,4,85,340,21/01/2024,2:49:27
+TXN-00273,Marco Ong,Mandaluyong,Delivery,Pares w/ Mami,Food Panda,Ate Cora,4,120,480,15/07/2024,2:00:07
+TXN-00274,Eduardo Castillo,Pasig,Delivery,Pares w/ Mami,Food Panda,Ate Grace,2,120,240,07/02/2024,19:08:12
+TXN-00275,Diego Aquino,Mandaluyong,Dine-In,Pares w/ Rice,Cash,Mang Tomas,2,105,210,22/08/2024,5:21:42
+TXN-00276,Nina Navarro,Taguig,Take-Out,Pares w/ Rice,Food Panda,Mang Rudy,3,105,315,08/11/2024,11:30:17
+TXN-00277,Clara Villanueva,Caloocan,Drive-Thru,Pares w/ Rice,Food Panda,Mang Ben,3,105,315,27/12/2024,22:59:08
+TXN-00278,Efren Navarro,Mandaluyong,Drive-Thru,Pares Special,GrabFood,Ate Cora,3,150,450,16/07/2024,6:31:06
+TXN-00279,Juan Castillo,Pasay,Dine-In,Siopao,Credit Card,Ate Cora,4,35,140,13/11/2024,1:19:48
+TXN-00280,Nina Ramos,Marikina,Take-Out,Siopao,GrabFood,Mang Tomas,1,35,35,20/08/2024,1:36:03
+TXN-00281,Diego Salazar,Marikina,Drive-Thru,Pares Special,GCash,Ate Nena,4,150,600,07/03/2024,11:17:15
+TXN-00282,Ana Mendoza,Quezon City,Drive-Thru,Pares,Maya,Kuya Joel,5,85,425,29/09/2024,7:19:41
+TXN-00283,Carlos Dela Cruz,Mandaluyong,Drive-Thru,Pares w/ Rice,GrabFood,Mang Tomas,4,105,420,25/09/2024,9:55:44
+TXN-00284,Isabel Villanueva,Marikina,Drive-Thru,Pares w/ Rice,Food Panda,Kuya Joel,5,105,525,21/03/2024,18:33:53
+TXN-00285,Gina Soriano,Pasay,Delivery,Kikiam,GrabFood,Mang Ben,2,25,50,27/06/2024,18:22:28
+TXN-00286,Elena Ramos,Mandaluyong,Delivery,Pares Special,GCash,Mang Ben,4,150,600,15/03/2024,22:01:54
+TXN-00287,Ronnie Pascual,Pasay,Drive-Thru,Siopao,Maya,Mang Rudy,2,35,70,25/09/2024,7:30:08
+TXN-00288,Felix Domingo,Mandaluyong,Drive-Thru,Siopao,Credit Card,Ate Grace,3,35,105,17/02/2024,13:56:56
+TXN-00289,Luisa Lim,Quezon City,Delivery,Pares w/ Rice,Credit Card,Mang Ben,3,105,315,17/01/2024,14:05:17
+TXN-00290,Efren Soriano,Pasay,Delivery,Extra Rice,GCash,Ate Liza,2,15,30,19/03/2024,17:24:37
+TXN-00291,Elena Reyes,Marikina,Take-Out,Pares Special,GrabFood,Ate Nena,5,150,750,03/04/2024,4:16:13
+TXN-00292,Ramon Lim,Taguig,Dine-In,Pares,GrabFood,Kuya Rico,1,85,85,09/06/2024,18:14:52
+TXN-00293,Rosa Dela Cruz,Marikina,Drive-Thru,Pares,Credit Card,Ate Nena,5,85,425,27/12/2024,1:50:12
+TXN-00294,Bernard Reyes,Pasig,Dine-In,Siopao,GrabFood,Ate Cora,3,35,105,21/04/2024,2:15:49
+TXN-00295,Lourdes Chan,Quezon City,Take-Out,Beef Mami,Credit Card,Kuya Rico,5,90,450,14/10/2024,3:03:26
+TXN-00296,Nina Flores,Marikina,Delivery,Pares,Cash,Mang Tomas,4,85,340,02/11/2024,6:19:31
+TXN-00297,Ana Go,Pasay,Delivery,Siopao,Credit Card,Mang Rudy,5,35,175,22/08/2024,8:20:40
+TXN-00298,Pedro Chan,Mandaluyong,Drive-Thru,Softdrinks,Maya,Ate Nena,4,30,120,11/12/2024,14:30:12
+TXN-00299,Lourdes Hernandez,Marikina,Delivery,Pares w/ Mami,GrabFood,Kuya Rico,3,120,360,04/03/2024,8:33:22
+TXN-00300,Luisa Aguilar,Marikina,Take-Out,Pares,GCash,Ate Cora,3,85,255,03/11/2024,8:29:19
+TXN-00301,Ramon Cruz,Taguig,Dine-In,Pares Bilao,GCash,Kuya Rico,4,450,1800,19/07/2024,8:45:49
+TXN-00302,Elena Santos,Pasay,Drive-Thru,Extra Rice,GCash,Ate Maria,3,15,45,29/12/2024,16:31:29
+TXN-00303,Felix Tan,Mandaluyong,Dine-In,Siopao,Maya,Ate Grace,3,35,105,27/04/2024,12:20:21
+TXN-00304,Ana Hernandez,Pasay,Take-Out,Beef Mami,Credit Card,Mang Rudy,1,90,90,16/09/2024,14:13:03
+TXN-00305,Gina Bautista,Pasay,Take-Out,Siopao,GCash,Kuya Rico,1,35,35,05/09/2024,7:13:15
+TXN-00306,Lourdes Manalo,Pasay,Drive-Thru,Extra Rice,GrabFood,Mang Rudy,2,15,30,25/06/2024,22:42:30
+TXN-00307,Sheila Co,Caloocan,Take-Out,Extra Rice,GrabFood,Ate Cora,5,15,75,07/11/2024,17:08:06
+TXN-00308,Diego Lim,Pasay,Dine-In,Pares w/ Mami,Food Panda,Ate Liza,5,120,600,22/06/2024,17:59:34
+TXN-00309,Diego Mendoza,Mandaluyong,Take-Out,Pares,GCash,Ate Grace,5,85,425,16/12/2024,21:31:39
+TXN-00310,Sheila Mendoza,Marikina,Drive-Thru,Softdrinks,Cash,Mang Rudy,4,30,120,15/02/2024,9:26:07
+TXN-00311,Pedro Navarro,Taguig,Drive-Thru,Extra Rice,Food Panda,Mang Tomas,1,15,15,25/06/2024,8:17:43
+TXN-00312,Maricel Bautista,Marikina,Dine-In,Softdrinks,Credit Card,Mang Ben,4,30,120,18/09/2024,12:38:58
+TXN-00313,Jose Reyes,Taguig,Delivery,Pares,GrabFood,Ate Liza,2,85,170,12/08/2024,20:15:06
+TXN-00314,Arnold Cruz,Taguig,Dine-In,Softdrinks,Maya,Kuya Joel,1,30,30,29/12/2024,4:56:34
+TXN-00315,Bernard Tan,Marikina,Drive-Thru,Pares w/ Rice,Maya,Kuya Joel,2,105,210,24/10/2024,16:01:52
+TXN-00316,Jose Domingo,Marikina,Take-Out,Extra Rice,GrabFood,Ate Grace,4,15,60,26/05/2024,3:16:12
+TXN-00317,Eduardo Navarro,Caloocan,Take-Out,Pares w/ Mami,Cash,Mang Tomas,2,120,240,27/07/2024,21:36:43
+TXN-00318,Lourdes Soriano,Taguig,Drive-Thru,Siopao,GCash,Ate Nena,4,35,140,18/09/2024,19:28:25
+TXN-00319,Miguel Mendoza,Marikina,Dine-In,Extra Rice,Cash,Kuya Joel,3,15,45,01/03/2024,11:50:09
+TXN-00320,Carlos Cruz,Quezon City,Dine-In,Pares Special,Credit Card,Ate Cora,1,150,150,03/04/2024,17:10:20
+TXN-00321,Maria Aquino,Taguig,Take-Out,Pares,Food Panda,Ate Nena,2,85,170,14/10/2024,20:20:35
+TXN-00322,Luisa Lopez,Pasig,Delivery,Pares,Food Panda,Ate Cora,2,85,170,14/07/2024,22:38:58
+TXN-00323,Arnold Torres,Marikina,Take-Out,Kikiam,Credit Card,Mang Ben,2,25,50,27/04/2024,10:38:54
+TXN-00324,Felix Chua,Marikina,Take-Out,Siopao,GrabFood,Kuya Joel,1,35,35,04/08/2024,10:59:20
+TXN-00325,Sofia Salazar,Marikina,Drive-Thru,Softdrinks,Food Panda,Ate Grace,4,30,120,19/01/2024,10:59:29
+TXN-00326,Luisa Aquino,Caloocan,Drive-Thru,Pares Bilao,GCash,Ate Nena,4,450,1800,28/02/2024,4:48:32
+TXN-00327,Marco Go,Quezon City,Drive-Thru,Siopao,Credit Card,Mang Rudy,2,35,70,09/11/2024,4:22:41
+TXN-00328,Elena Ramos,Caloocan,Delivery,Softdrinks,GrabFood,Ate Liza,2,30,60,31/05/2024,2:19:40
+TXN-00329,Isabel Tan,Pasig,Take-Out,Extra Rice,Cash,Mang Ben,3,15,45,06/02/2024,3:49:36
+TXN-00330,Maria Chan,Quezon City,Take-Out,Pares Bilao,Food Panda,Mang Rudy,5,450,2250,22/08/2024,9:38:26
+TXN-00331,Rowena Go,Pasay,Delivery,Beef Mami,Cash,Ate Nena,4,90,360,22/03/2024,8:59:14
+TXN-00332,Dante Pascual,Caloocan,Take-Out,Beef Mami,Credit Card,Ate Nena,1,90,90,17/10/2024,7:25:08
+TXN-00333,Luisa Aquino,Taguig,Delivery,Softdrinks,Maya,Mang Ben,3,30,90,28/10/2024,10:18:47
+TXN-00334,Nina Hernandez,Quezon City,Drive-Thru,Kikiam,Maya,Ate Nena,5,25,125,09/12/2024,2:24:13
+TXN-00335,Maria Aguilar,Pasig,Take-Out,Kikiam,GrabFood,Kuya Rico,3,25,75,10/06/2024,0:06:31
+TXN-00336,Gina Aguilar,Mandaluyong,Drive-Thru,Pares,Maya,Kuya Rico,3,85,255,03/08/2024,3:14:15
+TXN-00337,Eduardo Aguilar,Pasig,Take-Out,Beef Mami,Credit Card,Mang Rudy,3,90,270,30/03/2024,13:55:44
+TXN-00338,Efren Pascual,Marikina,Drive-Thru,Kikiam,Credit Card,Kuya Rico,3,25,75,23/10/2024,17:02:12
+TXN-00339,Lourdes Soriano,Taguig,Take-Out,Kikiam,Food Panda,Mang Tomas,2,25,50,24/02/2024,14:30:28
+TXN-00340,Rowena Cruz,Pasig,Dine-In,Softdrinks,Cash,Kuya Joel,1,30,30,22/11/2024,2:41:06
+TXN-00341,Ronnie Torres,Quezon City,Take-Out,Pares w/ Rice,Food Panda,Ate Maria,2,105,210,27/01/2024,15:30:25
+TXN-00342,Bernard Domingo,Mandaluyong,Drive-Thru,Kikiam,GrabFood,Ate Maria,1,25,25,28/08/2024,4:38:30
+TXN-00343,Isabel Dela Cruz,Quezon City,Dine-In,Pares,Food Panda,Mang Ben,1,85,85,25/07/2024,22:34:47
+TXN-00344,Diego Co,Marikina,Drive-Thru,Softdrinks,GCash,Ate Liza,3,30,90,07/01/2024,21:46:50
+TXN-00345,Elena Mendoza,Mandaluyong,Delivery,Pares w/ Mami,Maya,Mang Ben,5,120,600,28/02/2024,1:49:30
+TXN-00346,Eduardo Hernandez,Mandaluyong,Take-Out,Pares Bilao,GrabFood,Ate Nena,1,450,450,25/05/2024,3:05:33
+TXN-00347,Rowena Salazar,Pasig,Dine-In,Siopao,Cash,Kuya Joel,1,35,35,11/09/2024,3:15:30
+TXN-00348,Nina Reyes,Marikina,Dine-In,Pares Bilao,GrabFood,Kuya Rico,4,450,1800,02/08/2024,21:33:02
+TXN-00349,Carla Salazar,Pasig,Delivery,Pares w/ Mami,Food Panda,Ate Liza,4,120,480,24/11/2024,13:02:41
+TXN-00350,Carlos Chua,Pasig,Drive-Thru,Softdrinks,Maya,Mang Tomas,1,30,30,30/03/2024,11:34:44
+TXN-00351,Isabel Aguilar,Marikina,Dine-In,Pares w/ Mami,GCash,Ate Grace,3,120,360,15/12/2024,12:11:31
+TXN-00352,Pedro Ong,Pasig,Drive-Thru,Pares,Cash,Mang Ben,2,85,170,16/08/2024,5:34:23
+TXN-00353,Felix Co,Pasig,Drive-Thru,Pares w/ Rice,GrabFood,Mang Rudy,5,105,525,03/04/2024,15:21:47
+TXN-00354,Lourdes Torres,Pasig,Dine-In,Kikiam,Food Panda,Ate Grace,4,25,100,20/10/2024,16:47:19
+TXN-00355,Elena Co,Quezon City,Delivery,Pares,Food Panda,Ate Cora,1,85,85,18/06/2024,23:57:28
+TXN-00356,Ramon Santos,Marikina,Delivery,Pares Special,Credit Card,Ate Maria,4,150,600,27/10/2024,16:03:15
+TXN-00357,Eduardo Dela Cruz,Caloocan,Drive-Thru,Beef Mami,Cash,Ate Cora,3,90,270,03/08/2024,0:41:06
+TXN-00358,Jose Cruz,Pasay,Take-Out,Siopao,Credit Card,Kuya Rico,2,35,70,04/10/2024,4:39:11
+TXN-00359,Ana Cruz,Quezon City,Delivery,Pares Bilao,Credit Card,Ate Grace,3,450,1350,20/05/2024,7:58:11
+TXN-00360,Jose Flores,Taguig,Drive-Thru,Siopao,Food Panda,Mang Rudy,1,35,35,21/02/2024,17:03:17
+TXN-00361,Juan Cruz,Pasay,Dine-In,Softdrinks,Food Panda,Ate Cora,4,30,120,10/02/2024,8:45:35
+TXN-00362,Luisa Dela Cruz,Taguig,Dine-In,Kikiam,GrabFood,Mang Rudy,4,25,100,06/01/2024,1:01:22
+TXN-00363,Rosa Domingo,Taguig,Take-Out,Beef Mami,GCash,Mang Ben,5,90,450,21/07/2024,15:02:46
+TXN-00364,Pedro Cruz,Caloocan,Drive-Thru,Siopao,Maya,Kuya Joel,3,35,105,10/07/2024,18:14:53
+TXN-00365,Jose Castillo,Pasay,Take-Out,Siopao,GrabFood,Ate Maria,4,35,140,31/10/2024,4:58:54
+TXN-00366,Marco Garcia,Caloocan,Delivery,Pares Special,Cash,Kuya Joel,5,150,750,17/03/2024,4:38:29
+TXN-00367,Maricel Chan,Pasay,Drive-Thru,Kikiam,Maya,Kuya Joel,5,25,125,27/05/2024,18:49:51
+TXN-00368,Ramon Manalo,Marikina,Take-Out,Pares Special,Credit Card,Ate Grace,2,150,300,26/04/2024,22:15:35
+TXN-00369,Luisa Tan,Marikina,Drive-Thru,Pares w/ Rice,Food Panda,Ate Nena,4,105,420,04/05/2024,4:34:43
+TXN-00370,Efren Sy,Taguig,Delivery,Kikiam,Cash,Ate Cora,4,25,100,19/04/2024,2:35:12
+TXN-00371,Rosa Domingo,Pasig,Dine-In,Beef Mami,GrabFood,Ate Maria,5,90,450,31/07/2024,3:37:54
+TXN-00372,Luisa Co,Marikina,Dine-In,Beef Mami,Credit Card,Ate Maria,4,90,360,06/11/2024,0:58:04
+TXN-00373,Miguel Domingo,Caloocan,Drive-Thru,Pares w/ Rice,Credit Card,Ate Liza,3,105,315,04/04/2024,5:48:02
+TXN-00374,Felix Aquino,Mandaluyong,Drive-Thru,Extra Rice,Food Panda,Mang Tomas,5,15,75,05/07/2024,8:47:28
+TXN-00375,Bernard Go,Quezon City,Dine-In,Kikiam,GCash,Ate Grace,5,25,125,18/08/2024,20:48:10
+TXN-00376,Felix Salazar,Marikina,Drive-Thru,Pares w/ Rice,Maya,Kuya Joel,5,105,525,18/01/2024,10:52:30
+TXN-00377,Miguel Lopez,Mandaluyong,Take-Out,Pares w/ Mami,Credit Card,Ate Grace,1,120,120,08/02/2024,13:04:47
+TXN-00378,Sheila Aguilar,Marikina,Take-Out,Pares Bilao,Maya,Mang Tomas,4,450,1800,27/10/2024,4:45:04
+TXN-00379,Carla Go,Quezon City,Dine-In,Extra Rice,GrabFood,Kuya Rico,1,15,15,24/04/2024,23:37:40
+TXN-00380,Marco Sy,Caloocan,Drive-Thru,Kikiam,Maya,Ate Maria,3,25,75,13/05/2024,11:36:47
+TXN-00381,Ronnie Hernandez,Pasay,Dine-In,Pares w/ Mami,Maya,Mang Tomas,4,120,480,07/10/2024,15:28:16
+TXN-00382,Ramon Salazar,Quezon City,Take-Out,Pares w/ Mami,GrabFood,Ate Nena,1,120,120,26/11/2024,0:55:52
+TXN-00383,Rosa Villanueva,Mandaluyong,Drive-Thru,Softdrinks,Credit Card,Ate Nena,2,30,60,02/08/2024,14:10:36
+TXN-00384,Bernard Domingo,Taguig,Drive-Thru,Pares Bilao,Cash,Ate Cora,2,450,900,13/03/2024,15:15:07
+TXN-00385,Carla Aquino,Quezon City,Take-Out,Beef Mami,GCash,Mang Ben,4,90,360,18/08/2024,5:44:00
+TXN-00386,Maricel Chan,Mandaluyong,Take-Out,Pares w/ Mami,Maya,Ate Grace,5,120,600,09/02/2024,18:23:52
+TXN-00387,Miguel Domingo,Pasig,Drive-Thru,Beef Mami,Food Panda,Ate Grace,4,90,360,14/02/2024,12:08:14
+TXN-00388,Eduardo Aguilar,Quezon City,Delivery,Pares Special,Maya,Ate Maria,4,150,600,25/08/2024,15:48:26
+TXN-00389,Sheila Lim,Pasig,Delivery,Pares Special,Food Panda,Ate Cora,2,150,300,12/11/2024,6:35:24
+TXN-00390,Ana Lopez,Pasay,Dine-In,Pares w/ Mami,GCash,Ate Grace,2,120,240,01/05/2024,21:06:09
+TXN-00391,Carla Manalo,Caloocan,Drive-Thru,Pares w/ Rice,Credit Card,Kuya Rico,5,105,525,31/05/2024,2:44:24
+TXN-00392,Gina Salazar,Caloocan,Take-Out,Extra Rice,Credit Card,Mang Ben,5,15,75,26/09/2024,13:15:47
+TXN-00393,Efren Hernandez,Mandaluyong,Dine-In,Pares w/ Rice,Maya,Mang Tomas,2,105,210,02/05/2024,10:05:53
+TXN-00394,Efren Aquino,Mandaluyong,Drive-Thru,Extra Rice,Credit Card,Ate Maria,2,15,30,17/03/2024,0:43:45
+TXN-00395,Rosa Cruz,Mandaluyong,Dine-In,Pares Bilao,GCash,Mang Ben,4,450,1800,09/07/2024,1:00:34
+TXN-00396,Isabel Bautista,Caloocan,Drive-Thru,Pares,Food Panda,Ate Maria,3,85,255,28/03/2024,13:41:33
+TXN-00397,Felix Garcia,Pasay,Delivery,Softdrinks,Food Panda,Mang Tomas,5,30,150,14/02/2024,5:12:10
+TXN-00398,Carla Garcia,Marikina,Take-Out,Extra Rice,Maya,Mang Tomas,5,15,75,26/03/2024,2:57:30
+TXN-00399,Rowena Co,Quezon City,Drive-Thru,Extra Rice,Cash,Ate Nena,3,15,45,15/05/2024,14:58:22
+TXN-00400,Sofia Chan,Marikina,Drive-Thru,Beef Mami,GCash,Ate Cora,5,90,450,24/09/2024,21:11:26
+TXN-00401,Carlos Sy,Quezon City,Delivery,Pares w/ Rice,Food Panda,Mang Ben,2,105,210,12/11/2024,4:38:52
+TXN-00402,Ramon Lim,Pasay,Delivery,Pares Special,Food Panda,Mang Ben,5,150,750,06/03/2024,15:23:26
+TXN-00403,Dante Sy,Taguig,Dine-In,Softdrinks,Maya,Kuya Rico,1,30,30,22/02/2024,21:46:48
+TXN-00404,Ronnie Villanueva,Pasig,Take-Out,Pares w/ Rice,GrabFood,Kuya Joel,2,105,210,27/02/2024,1:05:15
+TXN-00405,Bernard Ramos,Marikina,Drive-Thru,Extra Rice,Credit Card,Ate Maria,2,15,30,12/08/2024,11:59:45
+TXN-00406,Diego Tan,Pasay,Delivery,Pares w/ Mami,Credit Card,Ate Maria,1,120,120,05/06/2024,16:50:28
+TXN-00407,Rowena Ong,Pasig,Dine-In,Kikiam,GrabFood,Ate Maria,5,25,125,02/01/2024,5:03:02
+TXN-00408,Isabel Aquino,Caloocan,Drive-Thru,Kikiam,GCash,Ate Maria,1,25,25,05/11/2024,6:15:20
+TXN-00409,Luisa Villanueva,Mandaluyong,Take-Out,Siopao,Food Panda,Ate Maria,3,35,105,17/11/2024,22:43:19
+TXN-00410,Ana Salazar,Pasig,Drive-Thru,Kikiam,Cash,Ate Liza,1,25,25,19/01/2024,2:13:08
+TXN-00411,Juan Dela Cruz,Caloocan,Take-Out,Pares w/ Rice,GrabFood,Mang Ben,4,105,420,26/06/2024,13:03:26
+TXN-00412,Bernard Castillo,Pasay,Dine-In,Pares w/ Rice,Maya,Kuya Rico,3,105,315,06/02/2024,11:59:30
+TXN-00413,Luisa Tan,Marikina,Take-Out,Pares,Credit Card,Ate Liza,4,85,340,31/08/2024,5:03:16
+TXN-00414,Nina Cruz,Caloocan,Take-Out,Pares w/ Mami,Food Panda,Ate Maria,1,120,120,24/03/2024,3:13:46
+TXN-00415,Ramon Co,Quezon City,Drive-Thru,Pares,GrabFood,Kuya Rico,1,85,85,27/09/2024,9:26:05
+TXN-00416,Eduardo Cruz,Marikina,Dine-In,Extra Rice,Cash,Ate Grace,1,15,15,30/03/2024,3:56:22
+TXN-00417,Eduardo Ong,Pasig,Take-Out,Kikiam,GrabFood,Kuya Rico,3,25,75,23/02/2024,12:08:15
+TXN-00418,Juan Manalo,Marikina,Take-Out,Pares w/ Mami,Credit Card,Ate Grace,5,120,600,07/08/2024,0:15:16
+TXN-00419,Carla Manalo,Marikina,Drive-Thru,Beef Mami,GCash,Ate Liza,2,90,180,23/12/2024,12:02:04
+TXN-00420,Ana Aguilar,Marikina,Drive-Thru,Pares w/ Mami,Maya,Kuya Joel,2,120,240,19/10/2024,11:18:06
+TXN-00421,Miguel Salazar,Quezon City,Take-Out,Kikiam,Food Panda,Ate Cora,2,25,50,06/04/2024,11:32:11
+TXN-00422,Dante Lim,Quezon City,Delivery,Pares Special,GCash,Mang Rudy,5,150,750,20/04/2024,21:39:15
+TXN-00423,Lourdes Aquino,Pasay,Dine-In,Pares Special,GCash,Ate Maria,5,150,750,14/03/2024,12:18:46
+TXN-00424,Nina Salazar,Mandaluyong,Dine-In,Pares Bilao,Food Panda,Mang Tomas,1,450,450,03/04/2024,21:02:41
+TXN-00425,Eduardo Chan,Pasig,Drive-Thru,Kikiam,Maya,Mang Rudy,3,25,75,21/02/2024,12:10:10
+TXN-00426,Jose Santos,Mandaluyong,Dine-In,Pares w/ Rice,Cash,Mang Ben,4,105,420,26/10/2024,10:20:28
+TXN-00427,Maria Sy,Taguig,Delivery,Beef Mami,GrabFood,Mang Rudy,1,90,90,24/12/2024,13:03:44
+TXN-00428,Eduardo Cruz,Marikina,Take-Out,Pares Bilao,Maya,Ate Liza,4,450,1800,29/09/2024,19:20:57
+TXN-00429,Gina Mendoza,Pasig,Take-Out,Siopao,Food Panda,Ate Grace,1,35,35,17/07/2024,19:42:18
+TXN-00430,Dante Co,Marikina,Dine-In,Pares Bilao,Maya,Kuya Joel,5,450,2250,03/09/2024,14:03:03
+TXN-00431,Jose Go,Taguig,Dine-In,Beef Mami,Credit Card,Ate Cora,1,90,90,05/04/2024,4:42:59
+TXN-00432,Sheila Tan,Marikina,Take-Out,Pares Special,Cash,Mang Tomas,1,150,150,30/04/2024,8:47:32
+TXN-00433,Nina Castillo,Mandaluyong,Delivery,Pares w/ Rice,GCash,Ate Grace,1,105,105,04/03/2024,21:01:50
+TXN-00434,Arnold Garcia,Pasig,Dine-In,Pares w/ Rice,Maya,Kuya Joel,3,105,315,11/10/2024,21:27:25
+TXN-00435,Miguel Lim,Mandaluyong,Dine-In,Siopao,Credit Card,Ate Maria,5,35,175,26/01/2024,1:19:48
+TXN-00436,Nina Chan,Mandaluyong,Take-Out,Softdrinks,Maya,Kuya Rico,3,30,90,22/01/2024,18:43:47
+TXN-00437,Felix Domingo,Marikina,Dine-In,Siopao,GCash,Mang Rudy,1,35,35,13/12/2024,13:11:08
+TXN-00438,Rowena Santos,Caloocan,Dine-In,Pares,Credit Card,Ate Grace,1,85,85,29/11/2024,17:33:41
+TXN-00439,Gina Chan,Quezon City,Drive-Thru,Pares Bilao,GCash,Ate Grace,2,450,900,10/03/2024,18:02:12
+TXN-00440,Lourdes Villanueva,Pasay,Dine-In,Beef Mami,Food Panda,Ate Grace,4,90,360,21/12/2024,22:23:06
+TXN-00441,Arnold Reyes,Caloocan,Take-Out,Pares w/ Mami,Food Panda,Mang Tomas,5,120,600,18/09/2024,17:51:01
+TXN-00442,Marco Chan,Pasay,Delivery,Pares Bilao,Maya,Ate Liza,1,450,450,06/12/2024,20:09:02
+TXN-00443,Sofia Mendoza,Pasay,Delivery,Softdrinks,GrabFood,Ate Cora,4,30,120,04/01/2024,8:16:41
+TXN-00444,Felix Pascual,Pasig,Take-Out,Beef Mami,GrabFood,Mang Rudy,4,90,360,23/05/2024,6:33:32
+TXN-00445,Gina Dela Cruz,Quezon City,Take-Out,Beef Mami,Food Panda,Ate Grace,2,90,180,03/01/2024,17:26:46
+TXN-00446,Dante Domingo,Taguig,Delivery,Pares,Cash,Ate Nena,3,85,255,01/01/2024,19:37:37
+TXN-00447,Nina Reyes,Caloocan,Delivery,Softdrinks,Cash,Mang Tomas,2,30,60,12/06/2024,6:58:02
+TXN-00448,Ronnie Chua,Pasay,Drive-Thru,Beef Mami,GrabFood,Ate Liza,5,90,450,09/06/2024,15:58:06
+TXN-00449,Pedro Salazar,Pasig,Drive-Thru,Pares Special,Cash,Ate Cora,1,150,150,15/07/2024,12:55:41
+TXN-00450,Sheila Torres,Caloocan,Delivery,Pares Special,Maya,Ate Grace,1,150,150,18/06/2024,4:20:03
+TXN-00451,Marco Ramos,Caloocan,Dine-In,Pares Bilao,GCash,Kuya Rico,3,450,1350,03/05/2024,18:30:46
+TXN-00452,Ana Flores,Taguig,Drive-Thru,Pares Special,Maya,Kuya Joel,1,150,150,01/03/2024,14:31:52
+TXN-00453,Dante Mendoza,Taguig,Delivery,Pares w/ Mami,Credit Card,Mang Ben,5,120,600,19/05/2024,9:28:51
+TXN-00454,Maricel Domingo,Pasay,Dine-In,Pares w/ Mami,GCash,Ate Grace,1,120,120,02/03/2024,11:04:54
+TXN-00455,Elena Castillo,Taguig,Dine-In,Pares w/ Rice,GrabFood,Mang Ben,1,105,105,03/10/2024,10:28:02
+TXN-00456,Eduardo Chan,Taguig,Take-Out,Siopao,Cash,Ate Maria,2,35,70,13/01/2024,7:42:21
+TXN-00457,Juan Reyes,Pasig,Take-Out,Pares w/ Mami,GCash,Ate Nena,2,120,240,17/02/2024,10:01:35
+TXN-00458,Bernard Salazar,Quezon City,Delivery,Pares Bilao,Cash,Mang Tomas,3,450,1350,23/09/2024,18:38:32
+TXN-00459,Bernard Hernandez,Pasig,Take-Out,Pares w/ Mami,Cash,Ate Grace,2,120,240,16/12/2024,17:52:23
+TXN-00460,Maria Flores,Mandaluyong,Drive-Thru,Pares w/ Mami,GrabFood,Kuya Joel,1,120,120,28/06/2024,6:47:02
+TXN-00461,Sheila Dela Cruz,Caloocan,Delivery,Extra Rice,GCash,Kuya Rico,1,15,15,28/05/2024,21:17:48
+TXN-00462,Arnold Torres,Quezon City,Take-Out,Siopao,GrabFood,Mang Ben,3,35,105,22/06/2024,11:07:40
+TXN-00463,Isabel Pascual,Quezon City,Dine-In,Extra Rice,Maya,Kuya Joel,4,15,60,09/12/2024,2:05:33
+TXN-00464,Bernard Chua,Pasig,Take-Out,Pares w/ Rice,GrabFood,Mang Rudy,4,105,420,18/03/2024,17:04:53
+TXN-00465,Ronnie Castillo,Taguig,Drive-Thru,Pares,Maya,Ate Cora,4,85,340,30/10/2024,21:58:59
+TXN-00466,Miguel Flores,Quezon City,Delivery,Softdrinks,Food Panda,Ate Nena,3,30,90,31/05/2024,1:58:33
+TXN-00467,Maricel Pascual,Mandaluyong,Delivery,Pares,Food Panda,Ate Nena,3,85,255,24/01/2024,0:06:35
+TXN-00468,Sheila Lopez,Pasay,Dine-In,Pares w/ Rice,GCash,Ate Cora,1,105,105,06/04/2024,12:11:42
+TXN-00469,Efren Chan,Caloocan,Take-Out,Pares Bilao,GCash,Ate Cora,3,450,1350,29/12/2024,10:45:07
+TXN-00470,Felix Santos,Marikina,Delivery,Kikiam,Food Panda,Ate Cora,3,25,75,21/12/2024,4:54:39
+TXN-00471,Efren Sy,Taguig,Delivery,Pares w/ Rice,GCash,Ate Maria,5,105,525,14/03/2024,8:27:53
+TXN-00472,Elena Manalo,Caloocan,Dine-In,Pares,Food Panda,Ate Maria,1,85,85,23/01/2024,1:31:24
+TXN-00473,Clara Mendoza,Pasig,Take-Out,Pares,Maya,Kuya Rico,3,85,255,22/12/2024,17:24:45
+TXN-00474,Pedro Aguilar,Marikina,Take-Out,Kikiam,Cash,Mang Rudy,1,25,25,09/01/2024,18:14:34
+TXN-00475,Ronnie Domingo,Taguig,Dine-In,Kikiam,Maya,Mang Ben,1,25,25,25/05/2024,8:07:06
+TXN-00476,Lourdes Dela Cruz,Pasig,Drive-Thru,Kikiam,GrabFood,Ate Grace,2,25,50,02/03/2024,10:02:33
+TXN-00477,Arnold Go,Mandaluyong,Delivery,Pares w/ Rice,GCash,Ate Cora,5,105,525,26/09/2024,14:27:05
+TXN-00478,Lourdes Lim,Pasay,Take-Out,Pares w/ Rice,GCash,Mang Tomas,4,105,420,29/04/2024,9:47:59
+TXN-00479,Dante Aguilar,Quezon City,Take-Out,Pares Special,Food Panda,Ate Grace,4,150,600,26/11/2024,15:37:46
+TXN-00480,Felix Garcia,Taguig,Take-Out,Pares Special,Maya,Ate Liza,2,150,300,05/09/2024,15:56:24
+TXN-00481,Rosa Salazar,Quezon City,Delivery,Beef Mami,Credit Card,Mang Tomas,3,90,270,04/05/2024,8:07:47
+TXN-00482,Ronnie Cruz,Pasay,Delivery,Siopao,Cash,Mang Tomas,2,35,70,07/04/2024,3:53:21
+TXN-00483,Lourdes Dela Cruz,Caloocan,Drive-Thru,Pares,Credit Card,Kuya Joel,4,85,340,19/06/2024,10:30:27
+TXN-00484,Ana Co,Taguig,Take-Out,Kikiam,GCash,Ate Maria,5,25,125,26/05/2024,0:29:34
+TXN-00485,Juan Villanueva,Pasay,Dine-In,Pares w/ Mami,Cash,Ate Grace,1,120,120,24/04/2024,18:44:51
+TXN-00486,Lourdes Cruz,Mandaluyong,Dine-In,Pares w/ Rice,Maya,Ate Cora,4,105,420,03/03/2024,17:44:18
+TXN-00487,Juan Dela Cruz,Marikina,Take-Out,Pares Special,Food Panda,Kuya Joel,4,150,600,30/09/2024,20:27:33
+TXN-00488,Ramon Mendoza,Caloocan,Drive-Thru,Pares w/ Rice,GrabFood,Mang Rudy,1,105,105,09/02/2024,13:47:28
+TXN-00489,Luisa Bautista,Caloocan,Dine-In,Softdrinks,Cash,Kuya Joel,3,30,90,13/09/2024,19:13:07
+TXN-00490,Nina Torres,Quezon City,Delivery,Pares Special,Cash,Kuya Joel,5,150,750,22/11/2024,10:00:40
+TXN-00491,Sheila Salazar,Mandaluyong,Drive-Thru,Pares w/ Mami,GCash,Ate Liza,3,120,360,16/11/2024,5:16:46
+TXN-00492,Bernard Bautista,Quezon City,Drive-Thru,Pares,Cash,Mang Ben,2,85,170,07/03/2024,14:16:17
+TXN-00493,Arnold Domingo,Pasay,Dine-In,Pares Bilao,GrabFood,Mang Rudy,4,450,1800,09/07/2024,4:42:45
+TXN-00494,Arnold Aquino,Pasay,Take-Out,Pares Bilao,Credit Card,Mang Tomas,2,450,900,24/05/2024,8:09:42
+TXN-00495,Miguel Lopez,Pasig,Delivery,Siopao,Food Panda,Mang Tomas,4,35,140,29/06/2024,20:39:15
+TXN-00496,Sheila Castillo,Pasig,Drive-Thru,Pares w/ Rice,Food Panda,Ate Nena,1,105,105,03/02/2024,12:51:00
+TXN-00497,Eduardo Co,Mandaluyong,Drive-Thru,Softdrinks,Food Panda,Ate Maria,1,30,30,22/11/2024,18:47:51
+TXN-00498,Luisa Cruz,Taguig,Dine-In,Pares Special,Food Panda,Ate Cora,2,150,300,04/07/2024,5:05:10
+TXN-00499,Clara Torres,Quezon City,Drive-Thru,Softdrinks,GCash,Kuya Rico,5,30,150,20/09/2024,9:04:58
+TXN-00500,Maria Dela Cruz,Quezon City,Drive-Thru,Beef Mami,GCash,Kuya Rico,2,90,180,19/02/2024,6:08:19
+TXN-00501,Gina Tan,Pasig,Dine-In,Pares Special,Cash,Kuya Joel,3,150,450,04/05/2024,10:16:52
+TXN-00502,Ramon Chan,Pasay,Drive-Thru,Softdrinks,Cash,Ate Cora,4,30,120,02/08/2024,15:31:04
+TXN-00503,Carla Garcia,Taguig,Take-Out,Pares Special,GCash,Ate Cora,5,150,750,30/10/2024,19:50:18
+TXN-00504,Ana Go,Quezon City,Dine-In,Pares Special,Maya,Mang Rudy,5,150,750,21/10/2024,18:35:22
+TXN-00505,Eduardo Salazar,Taguig,Drive-Thru,Kikiam,Cash,Kuya Rico,4,25,100,12/04/2024,19:55:54
+TXN-00506,Clara Manalo,Marikina,Drive-Thru,Siopao,Cash,Kuya Joel,4,35,140,26/02/2024,2:48:14
+TXN-00507,Lourdes Pascual,Pasay,Delivery,Kikiam,Cash,Ate Grace,2,25,50,20/01/2024,9:25:30
+TXN-00508,Efren Pascual,Pasig,Dine-In,Siopao,GCash,Kuya Rico,3,35,105,19/04/2024,3:01:12
+TXN-00509,Efren Villanueva,Pasay,Drive-Thru,Siopao,Food Panda,Ate Liza,4,35,140,27/10/2024,20:29:27
+TXN-00510,Gina Co,Taguig,Drive-Thru,Beef Mami,Food Panda,Ate Grace,4,90,360,23/03/2024,8:18:08
+TXN-00511,Rosa Cruz,Pasay,Drive-Thru,Pares,GCash,Mang Rudy,5,85,425,03/11/2024,15:13:30
+TXN-00512,Carlos Chua,Pasig,Take-Out,Pares Special,Cash,Ate Nena,1,150,150,08/03/2024,17:20:58
+TXN-00513,Gina Castillo,Marikina,Take-Out,Pares,Maya,Ate Grace,4,85,340,20/01/2024,21:14:47
+TXN-00514,Bernard Go,Quezon City,Dine-In,Extra Rice,GCash,Ate Grace,5,15,75,03/06/2024,9:46:12
+TXN-00515,Rosa Chan,Taguig,Delivery,Extra Rice,Maya,Kuya Rico,5,15,75,22/06/2024,11:59:07
+TXN-00516,Juan Aquino,Quezon City,Take-Out,Siopao,Food Panda,Ate Nena,1,35,35,20/04/2024,23:02:21
+TXN-00517,Carlos Ramos,Marikina,Drive-Thru,Beef Mami,Food Panda,Mang Tomas,2,90,180,20/09/2024,10:34:39
+TXN-00518,Pedro Salazar,Caloocan,Dine-In,Pares,GCash,Mang Ben,4,85,340,20/12/2024,5:56:22
+TXN-00519,Ronnie Salazar,Pasay,Drive-Thru,Pares Special,Credit Card,Ate Grace,3,150,450,04/10/2024,1:13:22
+TXN-00520,Marco Bautista,Marikina,Drive-Thru,Extra Rice,Food Panda,Ate Liza,3,15,45,25/03/2024,23:51:20
+TXN-00521,Efren Co,Pasay,Delivery,Pares,Maya,Ate Liza,5,85,425,14/09/2024,11:36:00
+TXN-00522,Miguel Salazar,Pasay,Delivery,Extra Rice,Maya,Mang Ben,1,15,15,10/05/2024,20:23:26
+TXN-00523,Dante Lopez,Quezon City,Drive-Thru,Beef Mami,GrabFood,Ate Grace,2,90,180,20/07/2024,3:31:32
+TXN-00524,Nina Bautista,Pasay,Drive-Thru,Pares w/ Rice,Credit Card,Kuya Joel,1,105,105,11/09/2024,18:46:33
+TXN-00525,Felix Co,Caloocan,Delivery,Pares,GrabFood,Ate Nena,5,85,425,02/10/2024,5:40:51
+TXN-00526,Sheila Castillo,Mandaluyong,Delivery,Softdrinks,GCash,Mang Rudy,4,30,120,18/12/2024,7:26:21
+TXN-00527,Nina Torres,Marikina,Delivery,Pares w/ Rice,GrabFood,Mang Rudy,3,105,315,08/02/2024,3:43:35
+TXN-00528,Jose Lopez,Pasay,Take-Out,Pares w/ Rice,GrabFood,Mang Ben,3,105,315,11/09/2024,9:46:22
+TXN-00529,Miguel Aguilar,Pasay,Drive-Thru,Pares Bilao,Cash,Ate Maria,3,450,1350,24/05/2024,14:19:52
+TXN-00530,Clara Cruz,Taguig,Take-Out,Pares,Food Panda,Ate Liza,5,85,425,13/08/2024,14:54:36
+TXN-00531,Carla Reyes,Pasig,Take-Out,Pares Bilao,GCash,Ate Nena,5,450,2250,26/04/2024,2:52:37
+TXN-00532,Arnold Go,Taguig,Take-Out,Kikiam,Maya,Kuya Rico,4,25,100,09/08/2024,9:13:33
+TXN-00533,Bernard Flores,Pasay,Dine-In,Pares w/ Mami,Cash,Ate Maria,4,120,480,09/05/2024,10:19:52
+TXN-00534,Dante Flores,Mandaluyong,Take-Out,Siopao,Credit Card,Ate Liza,2,35,70,22/10/2024,20:50:08
+TXN-00535,Bernard Dela Cruz,Taguig,Drive-Thru,Pares w/ Rice,Credit Card,Kuya Joel,5,105,525,17/06/2024,16:29:00
+TXN-00536,Carlos Tan,Pasay,Dine-In,Pares,Maya,Mang Rudy,1,85,85,26/07/2024,13:12:52
+TXN-00537,Juan Salazar,Marikina,Take-Out,Beef Mami,GCash,Ate Grace,1,90,90,20/09/2024,1:44:59
+TXN-00538,Eduardo Navarro,Mandaluyong,Delivery,Siopao,GCash,Ate Liza,2,35,70,10/02/2024,3:18:36
+TXN-00539,Marco Tan,Mandaluyong,Delivery,Pares,Credit Card,Kuya Rico,3,85,255,23/04/2024,4:42:41
+TXN-00540,Dante Mendoza,Caloocan,Drive-Thru,Kikiam,Cash,Ate Nena,4,25,100,19/05/2024,18:27:39
+TXN-00541,Lourdes Santos,Mandaluyong,Take-Out,Beef Mami,Cash,Ate Grace,2,90,180,23/03/2024,6:26:08
+TXN-00542,Bernard Ramos,Pasig,Dine-In,Pares,Food Panda,Mang Tomas,4,85,340,06/12/2024,15:59:00
+TXN-00543,Ronnie Garcia,Taguig,Drive-Thru,Pares w/ Mami,Credit Card,Ate Liza,1,120,120,19/01/2024,23:34:59
+TXN-00544,Ronnie Torres,Caloocan,Dine-In,Softdrinks,Maya,Kuya Joel,3,30,90,03/07/2024,11:41:39
+TXN-00545,Clara Manalo,Marikina,Take-Out,Pares w/ Mami,Credit Card,Ate Liza,5,120,600,15/04/2024,2:22:09
+TXN-00546,Luisa Garcia,Pasig,Dine-In,Softdrinks,Credit Card,Ate Nena,5,30,150,15/02/2024,23:21:56
+TXN-00547,Miguel Co,Mandaluyong,Take-Out,Pares Special,Maya,Kuya Joel,2,150,300,29/10/2024,9:06:09
+TXN-00548,Isabel Pascual,Caloocan,Drive-Thru,Siopao,Maya,Ate Nena,2,35,70,16/01/2024,13:17:16
+TXN-00549,Jose Go,Quezon City,Drive-Thru,Pares,GCash,Ate Liza,1,85,85,18/09/2024,2:04:28
+TXN-00550,Lourdes Garcia,Pasay,Take-Out,Softdrinks,Credit Card,Mang Ben,1,30,30,08/10/2024,6:06:06
+TXN-00551,Ana Co,Caloocan,Dine-In,Siopao,Maya,Ate Grace,4,35,140,20/01/2024,16:46:52
+TXN-00552,Ana Garcia,Pasig,Dine-In,Kikiam,Cash,Kuya Rico,4,25,100,14/10/2024,1:41:36
+TXN-00553,Arnold Hernandez,Mandaluyong,Delivery,Pares w/ Rice,GrabFood,Ate Liza,3,105,315,19/05/2024,2:23:48
+TXN-00554,Ana Aquino,Taguig,Drive-Thru,Kikiam,Maya,Kuya Joel,3,25,75,12/03/2024,6:27:59
+TXN-00555,Arnold Sy,Caloocan,Dine-In,Extra Rice,GCash,Mang Tomas,4,15,60,09/09/2024,5:41:15
+TXN-00556,Gina Aguilar,Taguig,Drive-Thru,Pares w/ Rice,GCash,Ate Cora,1,105,105,10/06/2024,19:39:33
+TXN-00557,Juan Chan,Marikina,Take-Out,Pares Bilao,Credit Card,Ate Maria,3,450,1350,25/08/2024,16:16:24
+TXN-00558,Maria Cruz,Pasay,Delivery,Pares w/ Mami,Cash,Mang Rudy,4,120,480,20/06/2024,9:30:31
+TXN-00559,Sheila Chan,Pasay,Dine-In,Pares Special,Credit Card,Ate Nena,5,150,750,28/03/2024,5:41:26
+TXN-00560,Sheila Salazar,Taguig,Take-Out,Extra Rice,Food Panda,Ate Cora,3,15,45,15/09/2024,0:13:53
+TXN-00561,Gina Flores,Mandaluyong,Drive-Thru,Pares,Credit Card,Kuya Rico,1,85,85,07/09/2024,2:54:38
+TXN-00562,Elena Villanueva,Pasay,Dine-In,Pares w/ Mami,Food Panda,Ate Nena,4,120,480,04/05/2024,18:31:25
+TXN-00563,Efren Lopez,Quezon City,Drive-Thru,Softdrinks,Credit Card,Ate Cora,4,30,120,05/06/2024,20:48:50
+TXN-00564,Nina Hernandez,Pasay,Dine-In,Extra Rice,Credit Card,Mang Tomas,1,15,15,28/11/2024,21:59:24
+TXN-00565,Maria Soriano,Mandaluyong,Dine-In,Pares w/ Mami,Cash,Ate Cora,4,120,480,09/06/2024,9:16:25
+TXN-00566,Diego Soriano,Caloocan,Drive-Thru,Pares Special,Maya,Ate Grace,3,150,450,11/12/2024,22:26:05
+TXN-00567,Marco Villanueva,Mandaluyong,Drive-Thru,Pares,GrabFood,Ate Grace,2,85,170,24/11/2024,3:36:32
+TXN-00568,Dante Domingo,Caloocan,Dine-In,Extra Rice,Maya,Ate Grace,1,15,15,08/02/2024,2:10:43
+TXN-00569,Sofia Lim,Quezon City,Dine-In,Siopao,GCash,Ate Maria,5,35,175,21/07/2024,23:15:13
+TXN-00570,Miguel Manalo,Caloocan,Take-Out,Pares w/ Rice,Cash,Kuya Joel,4,105,420,11/02/2024,18:57:12
+TXN-00571,Maricel Mendoza,Marikina,Delivery,Beef Mami,Cash,Kuya Joel,4,90,360,16/11/2024,11:24:05
+TXN-00572,Dante Chua,Taguig,Drive-Thru,Pares,GrabFood,Ate Cora,5,85,425,18/02/2024,2:29:09
+TXN-00573,Juan Navarro,Marikina,Dine-In,Softdrinks,Food Panda,Kuya Joel,2,30,60,12/07/2024,23:25:11
+TXN-00574,Diego Ong,Caloocan,Take-Out,Pares Special,GrabFood,Kuya Rico,4,150,600,25/12/2024,5:45:39
+TXN-00575,Clara Manalo,Pasay,Drive-Thru,Pares w/ Mami,Credit Card,Ate Cora,4,120,480,12/09/2024,14:32:50
+TXN-00576,Ramon Bautista,Taguig,Take-Out,Beef Mami,GCash,Kuya Joel,3,90,270,03/06/2024,18:25:01
+TXN-00577,Efren Lim,Mandaluyong,Delivery,Pares Special,GrabFood,Mang Rudy,5,150,750,26/04/2024,8:04:20
+TXN-00578,Clara Lim,Pasay,Delivery,Beef Mami,GrabFood,Kuya Rico,2,90,180,22/03/2024,16:39:50
+TXN-00579,Ronnie Salazar,Pasay,Dine-In,Pares w/ Rice,Maya,Mang Rudy,5,105,525,29/07/2024,22:23:13
+TXN-00580,Sheila Lim,Taguig,Delivery,Extra Rice,Credit Card,Mang Tomas,5,15,75,09/08/2024,20:44:00
+TXN-00581,Eduardo Torres,Quezon City,Dine-In,Softdrinks,GCash,Mang Ben,1,30,30,11/01/2024,1:33:12
+TXN-00582,Miguel Torres,Pasig,Dine-In,Pares w/ Rice,GrabFood,Mang Ben,3,105,315,22/09/2024,15:39:34
+TXN-00583,Sofia Co,Taguig,Dine-In,Beef Mami,Food Panda,Mang Rudy,5,90,450,13/01/2024,19:07:02
+TXN-00584,Elena Navarro,Pasig,Delivery,Beef Mami,GrabFood,Mang Tomas,5,90,450,31/05/2024,6:41:11
+TXN-00585,Maricel Domingo,Pasay,Dine-In,Pares Bilao,Cash,Mang Ben,4,450,1800,11/06/2024,0:40:43
+TXN-00586,Dante Chan,Pasig,Drive-Thru,Beef Mami,GCash,Ate Grace,5,90,450,03/12/2024,16:16:06
+TXN-00587,Clara Mendoza,Pasig,Take-Out,Pares Special,Maya,Ate Maria,5,150,750,14/10/2024,0:51:11
+TXN-00588,Rosa Tan,Mandaluyong,Dine-In,Pares w/ Rice,Credit Card,Mang Tomas,1,105,105,13/03/2024,20:44:52
+TXN-00589,Miguel Torres,Caloocan,Delivery,Pares Bilao,Cash,Ate Grace,3,450,1350,04/08/2024,9:52:30
+TXN-00590,Pedro Go,Pasay,Dine-In,Extra Rice,GrabFood,Ate Cora,2,15,30,16/01/2024,18:16:23
+TXN-00591,Felix Soriano,Pasay,Dine-In,Siopao,GrabFood,Ate Grace,4,35,140,03/11/2024,0:28:40
+TXN-00592,Diego Cruz,Pasig,Take-Out,Softdrinks,Credit Card,Mang Rudy,2,30,60,12/03/2024,15:47:03
+TXN-00593,Sofia Lopez,Caloocan,Delivery,Softdrinks,Maya,Ate Grace,4,30,120,05/02/2024,22:59:40
+TXN-00594,Clara Navarro,Taguig,Dine-In,Siopao,Cash,Ate Grace,2,35,70,19/10/2024,13:15:34
+TXN-00595,Bernard Manalo,Mandaluyong,Take-Out,Extra Rice,Cash,Ate Grace,2,15,30,17/12/2024,12:31:04
+TXN-00596,Miguel Soriano,Marikina,Delivery,Pares Bilao,Cash,Mang Rudy,1,450,450,30/05/2024,2:37:27
+TXN-00597,Diego Hernandez,Taguig,Dine-In,Kikiam,Maya,Ate Nena,5,25,125,08/11/2024,0:47:39
+TXN-00598,Ana Flores,Pasig,Dine-In,Kikiam,GrabFood,Ate Liza,5,25,125,02/02/2024,5:30:54
+TXN-00599,Sheila Dela Cruz,Pasig,Dine-In,Beef Mami,GCash,Mang Rudy,2,90,180,02/12/2024,3:55:34
+TXN-00600,Sheila Torres,Quezon City,Drive-Thru,Pares Bilao,GrabFood,Ate Grace,1,450,450,17/10/2024,7:31:37
+TXN-00601,Maria Flores,Pasig,Delivery,Pares,Food Panda,Ate Liza,1,85,85,29/01/2024,16:43:16
+TXN-00602,Miguel Dela Cruz,Taguig,Drive-Thru,Pares Special,GrabFood,Kuya Joel,2,150,300,20/12/2024,1:00:37
+TXN-00603,Eduardo Domingo,Quezon City,Dine-In,Pares Bilao,GrabFood,Ate Cora,3,450,1350,07/01/2024,19:26:06
+TXN-00604,Ronnie Chan,Quezon City,Delivery,Pares w/ Mami,Food Panda,Ate Liza,5,120,600,18/01/2024,22:14:52
+TXN-00605,Jose Bautista,Pasig,Drive-Thru,Siopao,Credit Card,Kuya Joel,3,35,105,23/08/2024,19:36:12
+TXN-00606,Isabel Lopez,Caloocan,Drive-Thru,Pares,Food Panda,Mang Ben,4,85,340,01/03/2024,23:02:25
+TXN-00607,Arnold Go,Pasig,Delivery,Pares w/ Rice,Cash,Mang Rudy,3,105,315,20/09/2024,6:47:29
+TXN-00608,Maria Santos,Mandaluyong,Drive-Thru,Softdrinks,Food Panda,Mang Rudy,2,30,60,18/02/2024,2:38:05
+TXN-00609,Lourdes Tan,Marikina,Delivery,Pares w/ Mami,GCash,Kuya Joel,3,120,360,22/03/2024,19:50:05
+TXN-00610,Rosa Lopez,Mandaluyong,Delivery,Softdrinks,GCash,Ate Liza,2,30,60,03/03/2024,18:12:12
+TXN-00611,Maria Chan,Pasig,Drive-Thru,Pares w/ Rice,GrabFood,Mang Rudy,5,105,525,27/11/2024,5:33:22
+TXN-00612,Jose Ramos,Quezon City,Take-Out,Pares w/ Mami,GrabFood,Ate Cora,3,120,360,18/09/2024,2:33:37
+TXN-00613,Pedro Domingo,Marikina,Take-Out,Extra Rice,Cash,Mang Ben,3,15,45,18/05/2024,22:46:14
+TXN-00614,Carlos Villanueva,Taguig,Drive-Thru,Pares Special,Maya,Ate Cora,1,150,150,15/12/2024,19:42:48
+TXN-00615,Felix Aguilar,Pasay,Delivery,Siopao,Credit Card,Kuya Rico,5,35,175,29/02/2024,10:25:26
+TXN-00616,Maricel Lopez,Marikina,Drive-Thru,Pares,Maya,Ate Grace,3,85,255,05/04/2024,20:31:06
+TXN-00617,Nina Hernandez,Taguig,Delivery,Pares w/ Rice,Maya,Ate Maria,3,105,315,07/12/2024,4:29:20
+TXN-00618,Bernard Manalo,Quezon City,Delivery,Softdrinks,GCash,Mang Rudy,1,30,30,09/03/2024,12:17:47
+TXN-00619,Arnold Salazar,Quezon City,Dine-In,Beef Mami,Cash,Mang Rudy,3,90,270,12/10/2024,3:07:52
+TXN-00620,Eduardo Ong,Mandaluyong,Take-Out,Pares,Cash,Mang Rudy,5,85,425,13/08/2024,1:44:47
+TXN-00621,Isabel Pascual,Marikina,Take-Out,Siopao,Maya,Kuya Joel,5,35,175,13/12/2024,10:33:10
+TXN-00622,Rowena Bautista,Caloocan,Drive-Thru,Beef Mami,Food Panda,Mang Rudy,5,90,450,12/10/2024,0:10:09
+TXN-00623,Diego Santos,Marikina,Take-Out,Pares w/ Mami,Food Panda,Kuya Rico,4,120,480,21/05/2024,13:28:22
+TXN-00624,Rosa Flores,Mandaluyong,Take-Out,Softdrinks,GrabFood,Ate Maria,2,30,60,22/06/2024,13:04:33
+TXN-00625,Dante Pascual,Caloocan,Dine-In,Kikiam,Maya,Ate Grace,1,25,25,26/03/2024,5:32:31
+TXN-00626,Carlos Navarro,Pasig,Delivery,Beef Mami,Credit Card,Ate Maria,1,90,90,16/09/2024,21:40:10
+TXN-00627,Bernard Villanueva,Quezon City,Delivery,Extra Rice,GrabFood,Mang Ben,1,15,15,16/01/2024,17:56:19
+TXN-00628,Rosa Aquino,Marikina,Drive-Thru,Pares Special,Maya,Ate Cora,5,150,750,09/08/2024,16:16:40
+TXN-00629,Eduardo Go,Caloocan,Drive-Thru,Pares w/ Mami,Maya,Ate Grace,5,120,600,07/04/2024,22:57:19
+TXN-00630,Clara Santos,Mandaluyong,Take-Out,Extra Rice,Credit Card,Kuya Rico,4,15,60,10/12/2024,19:02:30
+TXN-00631,Bernard Ramos,Caloocan,Take-Out,Beef Mami,GCash,Kuya Rico,1,90,90,19/07/2024,1:52:20
+TXN-00632,Efren Garcia,Marikina,Take-Out,Kikiam,Credit Card,Ate Grace,5,25,125,05/10/2024,19:44:44
+TXN-00633,Nina Pascual,Caloocan,Take-Out,Pares w/ Mami,GrabFood,Kuya Joel,4,120,480,19/09/2024,11:35:39
+TXN-00634,Pedro Aguilar,Mandaluyong,Take-Out,Pares,GCash,Mang Rudy,2,85,170,18/01/2024,0:08:03
+TXN-00635,Maria Flores,Pasay,Take-Out,Pares,Food Panda,Kuya Joel,5,85,425,27/02/2024,6:52:55
+TXN-00636,Juan Chua,Marikina,Delivery,Pares Special,Cash,Ate Nena,5,150,750,04/09/2024,21:04:27
+TXN-00637,Rowena Pascual,Caloocan,Take-Out,Extra Rice,Credit Card,Ate Cora,5,15,75,02/07/2024,7:53:30
+TXN-00638,Dante Flores,Mandaluyong,Delivery,Pares w/ Rice,GCash,Ate Grace,5,105,525,14/11/2024,21:10:40
+TXN-00639,Jose Lopez,Taguig,Drive-Thru,Extra Rice,GCash,Ate Liza,5,15,75,17/08/2024,14:45:13
+TXN-00640,Rowena Go,Mandaluyong,Drive-Thru,Pares,GCash,Ate Cora,2,85,170,22/07/2024,6:01:22
+TXN-00641,Arnold Manalo,Mandaluyong,Dine-In,Pares w/ Mami,Food Panda,Mang Rudy,2,120,240,04/07/2024,1:25:20
+TXN-00642,Sheila Torres,Mandaluyong,Dine-In,Pares w/ Mami,GrabFood,Kuya Joel,1,120,120,06/07/2024,12:48:40
+TXN-00643,Rowena Reyes,Marikina,Drive-Thru,Softdrinks,GCash,Ate Maria,4,30,120,24/05/2024,2:10:04
+TXN-00644,Maricel Tan,Pasig,Dine-In,Pares Bilao,Credit Card,Kuya Rico,3,450,1350,17/08/2024,0:19:33
+TXN-00645,Elena Go,Pasig,Dine-In,Siopao,Maya,Ate Cora,4,35,140,24/10/2024,16:19:20
+TXN-00646,Carlos Santos,Marikina,Dine-In,Softdrinks,Food Panda,Mang Rudy,4,30,120,10/04/2024,8:54:59
+TXN-00647,Eduardo Salazar,Caloocan,Delivery,Pares w/ Mami,Credit Card,Ate Grace,5,120,600,04/01/2024,1:03:12
+TXN-00648,Bernard Aguilar,Pasay,Delivery,Pares w/ Mami,Food Panda,Kuya Joel,2,120,240,14/06/2024,17:16:30
+TXN-00649,Miguel Domingo,Taguig,Take-Out,Pares Special,Credit Card,Mang Rudy,3,150,450,25/08/2024,21:08:28
+TXN-00650,Sofia Soriano,Mandaluyong,Drive-Thru,Softdrinks,Maya,Mang Ben,4,30,120,10/03/2024,15:47:14
+TXN-00651,Ronnie Aquino,Marikina,Take-Out,Pares Special,GrabFood,Ate Liza,3,150,450,27/10/2024,22:00:56
+TXN-00652,Ronnie Flores,Quezon City,Take-Out,Beef Mami,Food Panda,Kuya Joel,4,90,360,31/10/2024,9:06:26
+TXN-00653,Ronnie Domingo,Marikina,Dine-In,Kikiam,GCash,Kuya Joel,5,25,125,26/08/2024,17:07:52
+TXN-00654,Pedro Pascual,Mandaluyong,Drive-Thru,Pares,Cash,Ate Liza,1,85,85,15/11/2024,23:17:49
+TXN-00655,Jose Manalo,Quezon City,Drive-Thru,Siopao,Credit Card,Ate Cora,2,35,70,24/05/2024,6:26:02
+TXN-00656,Clara Reyes,Pasig,Take-Out,Softdrinks,GrabFood,Ate Maria,3,30,90,03/10/2024,14:38:49
+TXN-00657,Rowena Domingo,Pasig,Delivery,Extra Rice,GCash,Mang Tomas,1,15,15,19/03/2024,14:02:51
+TXN-00658,Ronnie Lopez,Mandaluyong,Take-Out,Pares Special,GrabFood,Mang Tomas,5,150,750,19/07/2024,13:43:53
+TXN-00659,Juan Flores,Quezon City,Delivery,Kikiam,Credit Card,Ate Grace,2,25,50,11/09/2024,15:13:14
+TXN-00660,Carlos Navarro,Quezon City,Dine-In,Pares Bilao,Cash,Mang Rudy,4,450,1800,15/08/2024,20:39:47
+TXN-00661,Felix Castillo,Pasay,Delivery,Siopao,GCash,Ate Cora,5,35,175,21/12/2024,14:30:06
+TXN-00662,Eduardo Aguilar,Quezon City,Delivery,Beef Mami,GCash,Kuya Joel,4,90,360,27/12/2024,7:33:39
+TXN-00663,Jose Navarro,Pasay,Delivery,Softdrinks,Cash,Mang Rudy,1,30,30,05/08/2024,4:48:56
+TXN-00664,Maricel Aguilar,Pasay,Drive-Thru,Siopao,Credit Card,Ate Cora,5,35,175,12/11/2024,1:04:57
+TXN-00665,Ramon Ong,Taguig,Drive-Thru,Extra Rice,Food Panda,Mang Tomas,2,15,30,21/10/2024,10:09:45
+TXN-00666,Jose Aquino,Marikina,Take-Out,Extra Rice,GrabFood,Ate Nena,1,15,15,10/04/2024,9:03:15
+TXN-00667,Diego Soriano,Quezon City,Delivery,Kikiam,GCash,Mang Ben,4,25,100,17/05/2024,9:05:44
+TXN-00668,Lourdes Co,Pasay,Dine-In,Pares w/ Mami,Food Panda,Kuya Rico,4,120,480,18/09/2024,21:19:10
+TXN-00669,Carlos Chua,Mandaluyong,Delivery,Extra Rice,GCash,Ate Nena,3,15,45,17/05/2024,13:12:44
+TXN-00670,Lourdes Lopez,Pasig,Delivery,Extra Rice,GCash,Ate Nena,2,15,30,01/04/2024,11:03:59
+TXN-00671,Clara Castillo,Caloocan,Dine-In,Beef Mami,Cash,Ate Liza,2,90,180,21/11/2024,1:12:16
+TXN-00672,Dante Chan,Mandaluyong,Dine-In,Extra Rice,Credit Card,Ate Grace,5,15,75,03/01/2024,19:44:13
+TXN-00673,Arnold Chua,Mandaluyong,Delivery,Pares Special,Credit Card,Kuya Rico,3,150,450,10/07/2024,10:56:41
+TXN-00674,Elena Ong,Mandaluyong,Take-Out,Softdrinks,Cash,Mang Rudy,3,30,90,03/06/2024,18:30:20
+TXN-00675,Isabel Reyes,Mandaluyong,Delivery,Pares Bilao,Credit Card,Kuya Rico,4,450,1800,31/12/2024,4:12:50
+TXN-00676,Diego Hernandez,Pasay,Dine-In,Extra Rice,Cash,Ate Nena,1,15,15,28/09/2024,10:06:39
+TXN-00677,Ramon Castillo,Mandaluyong,Delivery,Pares Bilao,GCash,Mang Rudy,5,450,2250,09/02/2024,9:02:16
+TXN-00678,Nina Manalo,Pasay,Delivery,Siopao,GCash,Ate Maria,2,35,70,14/04/2024,21:04:00
+TXN-00679,Ronnie Ong,Pasay,Delivery,Pares Bilao,Credit Card,Mang Ben,2,450,900,12/06/2024,0:13:45
+TXN-00680,Pedro Aguilar,Marikina,Take-Out,Extra Rice,Cash,Mang Ben,2,15,30,10/08/2024,3:55:28
+TXN-00681,Rowena Aquino,Caloocan,Take-Out,Beef Mami,GrabFood,Kuya Rico,5,90,450,17/06/2024,2:34:14
+TXN-00682,Carla Pascual,Caloocan,Delivery,Extra Rice,Credit Card,Mang Ben,1,15,15,09/03/2024,20:05:56
+TXN-00683,Felix Reyes,Taguig,Dine-In,Siopao,GrabFood,Kuya Rico,5,35,175,29/11/2024,15:49:06
+TXN-00684,Miguel Pascual,Pasig,Dine-In,Pares,Credit Card,Ate Grace,2,85,170,12/11/2024,7:20:03
+TXN-00685,Isabel Soriano,Pasig,Delivery,Siopao,Maya,Mang Tomas,3,35,105,20/05/2024,4:18:02
+TXN-00686,Rowena Domingo,Mandaluyong,Take-Out,Pares Bilao,Food Panda,Ate Cora,1,450,450,16/05/2024,14:24:01
+TXN-00687,Luisa Castillo,Pasay,Drive-Thru,Softdrinks,GrabFood,Ate Maria,2,30,60,30/10/2024,7:00:28
+TXN-00688,Luisa Hernandez,Marikina,Take-Out,Pares w/ Mami,GCash,Ate Grace,4,120,480,26/08/2024,13:45:39
+TXN-00689,Eduardo Chan,Quezon City,Dine-In,Pares Bilao,GCash,Ate Grace,5,450,2250,10/08/2024,6:02:54
+TXN-00690,Bernard Bautista,Marikina,Delivery,Beef Mami,Food Panda,Kuya Joel,3,90,270,03/05/2024,7:31:09
+TXN-00691,Rowena Castillo,Marikina,Drive-Thru,Siopao,Credit Card,Kuya Rico,4,35,140,30/10/2024,13:12:20
+TXN-00692,Lourdes Lopez,Marikina,Delivery,Pares w/ Rice,GrabFood,Ate Liza,1,105,105,18/02/2024,19:27:23
+TXN-00693,Ana Garcia,Quezon City,Drive-Thru,Beef Mami,Food Panda,Mang Tomas,2,90,180,03/06/2024,10:43:59
+TXN-00694,Dante Cruz,Quezon City,Delivery,Pares,Food Panda,Kuya Rico,4,85,340,22/07/2024,17:52:24
+TXN-00695,Elena Lopez,Marikina,Delivery,Pares w/ Mami,Credit Card,Kuya Rico,4,120,480,30/04/2024,9:32:36
+TXN-00696,Rosa Santos,Quezon City,Delivery,Pares w/ Rice,Maya,Ate Maria,5,105,525,21/11/2024,21:33:07
+TXN-00697,Miguel Soriano,Taguig,Take-Out,Extra Rice,GrabFood,Mang Rudy,5,15,75,29/12/2024,7:30:14
+TXN-00698,Marco Salazar,Marikina,Drive-Thru,Pares w/ Rice,Food Panda,Mang Rudy,5,105,525,20/08/2024,7:53:18
+TXN-00699,Isabel Lopez,Pasig,Dine-In,Siopao,Credit Card,Mang Ben,3,35,105,06/07/2024,7:19:08
+TXN-00700,Pedro Bautista,Quezon City,Dine-In,Kikiam,Food Panda,Kuya Rico,4,25,100,11/04/2024,3:34:37
+TXN-00701,Isabel Santos,Marikina,Drive-Thru,Kikiam,Credit Card,Mang Ben,3,25,75,01/07/2024,11:14:30
+TXN-00702,Luisa Manalo,Caloocan,Dine-In,Pares,Food Panda,Ate Grace,4,85,340,06/11/2024,3:34:14
+TXN-00703,Isabel Dela Cruz,Taguig,Take-Out,Beef Mami,GCash,Kuya Joel,4,90,360,08/12/2024,20:20:47
+TXN-00704,Jose Dela Cruz,Marikina,Take-Out,Pares Bilao,Food Panda,Ate Cora,2,450,900,12/04/2024,9:09:13
+TXN-00705,Lourdes Soriano,Pasig,Delivery,Siopao,Credit Card,Ate Nena,3,35,105,09/09/2024,2:03:27
+TXN-00706,Luisa Garcia,Marikina,Drive-Thru,Pares w/ Mami,Food Panda,Ate Maria,2,120,240,23/02/2024,7:25:41
+TXN-00707,Carlos Villanueva,Quezon City,Take-Out,Siopao,Cash,Mang Rudy,5,35,175,10/07/2024,7:44:06
+TXN-00708,Luisa Ramos,Caloocan,Drive-Thru,Pares,GrabFood,Mang Tomas,2,85,170,09/02/2024,23:15:28
+TXN-00709,Juan Pascual,Caloocan,Delivery,Beef Mami,Credit Card,Mang Ben,1,90,90,28/02/2024,18:28:25
+TXN-00710,Ronnie Sy,Quezon City,Delivery,Extra Rice,Cash,Kuya Rico,3,15,45,29/06/2024,7:51:08
+TXN-00711,Eduardo Cruz,Mandaluyong,Drive-Thru,Pares,GCash,Ate Nena,3,85,255,28/10/2024,11:36:32
+TXN-00712,Juan Garcia,Pasig,Take-Out,Siopao,Credit Card,Ate Maria,4,35,140,17/11/2024,21:52:07
+TXN-00713,Marco Tan,Pasig,Dine-In,Beef Mami,Food Panda,Ate Nena,1,90,90,18/03/2024,14:29:27
+TXN-00714,Luisa Go,Pasay,Take-Out,Extra Rice,GrabFood,Mang Tomas,4,15,60,21/09/2024,21:30:09
+TXN-00715,Miguel Pascual,Marikina,Delivery,Softdrinks,GCash,Ate Grace,5,30,150,17/02/2024,16:26:29
+TXN-00716,Elena Salazar,Taguig,Delivery,Pares,Cash,Kuya Rico,2,85,170,14/02/2024,2:34:10
+TXN-00717,Eduardo Sy,Caloocan,Dine-In,Siopao,Cash,Ate Cora,5,35,175,16/02/2024,17:12:54
+TXN-00718,Sofia Ong,Quezon City,Take-Out,Extra Rice,GCash,Ate Maria,5,15,75,01/03/2024,10:37:46
+TXN-00719,Gina Ong,Marikina,Dine-In,Pares w/ Mami,Cash,Ate Grace,5,120,600,11/05/2024,16:19:21
+TXN-00720,Ana Torres,Taguig,Take-Out,Pares w/ Rice,Maya,Mang Rudy,5,105,525,03/11/2024,15:00:00
+TXN-00721,Carlos Santos,Marikina,Drive-Thru,Kikiam,Maya,Kuya Rico,4,25,100,11/10/2024,23:48:54
+TXN-00722,Ronnie Hernandez,Mandaluyong,Delivery,Siopao,Food Panda,Ate Maria,1,35,35,07/07/2024,17:20:37
+TXN-00723,Isabel Castillo,Pasay,Drive-Thru,Beef Mami,Maya,Ate Cora,5,90,450,13/03/2024,17:29:13
+TXN-00724,Diego Torres,Taguig,Delivery,Softdrinks,Maya,Mang Rudy,2,30,60,27/01/2024,23:58:34
+TXN-00725,Dante Salazar,Mandaluyong,Drive-Thru,Kikiam,GrabFood,Kuya Rico,4,25,100,01/01/2024,12:42:33
+TXN-00726,Sofia Ong,Mandaluyong,Take-Out,Pares,Maya,Ate Liza,5,85,425,29/11/2024,0:13:40
+TXN-00727,Diego Domingo,Taguig,Take-Out,Softdrinks,Food Panda,Mang Ben,4,30,120,14/03/2024,23:42:41
+TXN-00728,Ramon Garcia,Quezon City,Dine-In,Kikiam,Cash,Kuya Rico,4,25,100,06/09/2024,3:39:27
+TXN-00729,Ana Pascual,Caloocan,Dine-In,Pares w/ Rice,Cash,Ate Cora,1,105,105,19/03/2024,17:30:47
+TXN-00730,Clara Lim,Mandaluyong,Delivery,Pares Bilao,Cash,Ate Grace,4,450,1800,23/07/2024,11:00:37
+TXN-00731,Jose Santos,Caloocan,Drive-Thru,Beef Mami,Cash,Ate Maria,5,90,450,06/10/2024,0:48:07
+TXN-00732,Lourdes Chua,Taguig,Delivery,Pares,GrabFood,Mang Tomas,3,85,255,04/08/2024,23:07:20
+TXN-00733,Maria Tan,Quezon City,Delivery,Pares Special,Cash,Ate Nena,3,150,450,24/07/2024,16:49:53
+TXN-00734,Lourdes Lopez,Mandaluyong,Drive-Thru,Softdrinks,GCash,Ate Nena,1,30,30,09/02/2024,13:29:11
+TXN-00735,Bernard Flores,Mandaluyong,Drive-Thru,Softdrinks,GrabFood,Ate Liza,2,30,60,09/08/2024,15:02:34
+TXN-00736,Marco Lim,Marikina,Drive-Thru,Pares Special,Cash,Kuya Rico,3,150,450,19/09/2024,4:43:34
+TXN-00737,Diego Villanueva,Marikina,Take-Out,Pares w/ Rice,Food Panda,Ate Cora,5,105,525,05/06/2024,4:47:02
+TXN-00738,Ramon Soriano,Pasay,Delivery,Extra Rice,Credit Card,Kuya Joel,3,15,45,16/12/2024,17:46:10
+TXN-00739,Felix Soriano,Caloocan,Drive-Thru,Kikiam,Food Panda,Mang Ben,5,25,125,03/04/2024,17:41:48
+TXN-00740,Eduardo Santos,Marikina,Dine-In,Kikiam,Maya,Ate Cora,4,25,100,23/06/2024,1:00:01
+TXN-00741,Arnold Bautista,Quezon City,Delivery,Pares,GCash,Ate Nena,5,85,425,22/02/2024,17:05:24
+TXN-00742,Efren Lim,Pasig,Delivery,Kikiam,Food Panda,Mang Rudy,1,25,25,26/10/2024,21:06:58
+TXN-00743,Felix Torres,Quezon City,Dine-In,Softdrinks,Credit Card,Ate Grace,5,30,150,25/12/2024,20:13:21
+TXN-00744,Sofia Chua,Mandaluyong,Take-Out,Pares w/ Rice,GCash,Mang Ben,2,105,210,13/04/2024,3:52:07
+TXN-00745,Eduardo Aguilar,Caloocan,Dine-In,Siopao,GrabFood,Ate Grace,1,35,35,09/08/2024,19:19:32
+TXN-00746,Efren Chua,Marikina,Dine-In,Extra Rice,Food Panda,Mang Ben,2,15,30,08/07/2024,21:03:57
+TXN-00747,Jose Ong,Quezon City,Delivery,Pares,Maya,Kuya Joel,5,85,425,28/05/2024,10:16:03
+TXN-00748,Dante Lopez,Marikina,Dine-In,Pares Bilao,GrabFood,Kuya Joel,1,450,450,04/12/2024,0:59:52
+TXN-00749,Maria Villanueva,Mandaluyong,Take-Out,Pares,Maya,Mang Rudy,3,85,255,22/07/2024,21:36:25
+TXN-00750,Sheila Tan,Taguig,Drive-Thru,Beef Mami,Food Panda,Ate Cora,2,90,180,20/01/2024,20:52:43
+TXN-00751,Carla Bautista,Pasig,Drive-Thru,Softdrinks,GCash,Kuya Rico,1,30,30,27/03/2024,11:59:17
+TXN-00752,Felix Tan,Quezon City,Drive-Thru,Kikiam,Maya,Ate Liza,1,25,25,04/07/2024,1:17:12
+TXN-00753,Dante Lim,Caloocan,Take-Out,Pares Bilao,Credit Card,Mang Rudy,5,450,2250,17/06/2024,23:45:02
+TXN-00754,Bernard Aguilar,Caloocan,Take-Out,Beef Mami,GCash,Ate Liza,4,90,360,02/06/2024,18:38:17
+TXN-00755,Sheila Go,Mandaluyong,Dine-In,Siopao,Cash,Kuya Joel,4,35,140,05/05/2024,20:24:53
+TXN-00756,Carlos Villanueva,Pasay,Dine-In,Pares Bilao,Maya,Kuya Rico,3,450,1350,15/05/2024,12:27:52
+TXN-00757,Maricel Hernandez,Mandaluyong,Take-Out,Kikiam,Credit Card,Mang Tomas,5,25,125,15/11/2024,7:43:06
+TXN-00758,Sofia Torres,Pasig,Dine-In,Beef Mami,Cash,Mang Tomas,2,90,180,23/09/2024,10:00:39
+TXN-00759,Pedro Chan,Pasig,Delivery,Beef Mami,Cash,Ate Grace,5,90,450,26/12/2024,3:44:48
+TXN-00760,Nina Santos,Pasay,Take-Out,Pares w/ Mami,GrabFood,Mang Rudy,3,120,360,24/06/2024,0:52:40
+TXN-00761,Diego Ong,Pasay,Drive-Thru,Beef Mami,Food Panda,Kuya Rico,2,90,180,31/07/2024,11:02:34
+TXN-00762,Arnold Domingo,Mandaluyong,Dine-In,Pares,Maya,Kuya Rico,4,85,340,14/08/2024,15:59:59
+TXN-00763,Maricel Lim,Mandaluyong,Delivery,Pares,Cash,Ate Maria,3,85,255,19/03/2024,4:37:22
+TXN-00764,Sheila Ramos,Marikina,Delivery,Pares,Cash,Mang Tomas,1,85,85,31/05/2024,4:26:07
+TXN-00765,Eduardo Navarro,Marikina,Dine-In,Siopao,Maya,Ate Maria,4,35,140,31/03/2024,0:38:51
+TXN-00766,Rosa Mendoza,Mandaluyong,Drive-Thru,Pares Special,Food Panda,Mang Tomas,5,150,750,04/02/2024,10:24:43
+TXN-00767,Diego Bautista,Pasay,Drive-Thru,Pares,Credit Card,Kuya Rico,2,85,170,24/12/2024,10:10:49
+TXN-00768,Sofia Castillo,Marikina,Delivery,Pares,GCash,Mang Rudy,3,85,255,23/09/2024,0:14:38
+TXN-00769,Miguel Chua,Taguig,Dine-In,Siopao,Food Panda,Mang Ben,1,35,35,31/08/2024,6:48:27
+TXN-00770,Arnold Aquino,Marikina,Take-Out,Beef Mami,Cash,Kuya Joel,2,90,180,12/05/2024,23:40:40
+TXN-00771,Bernard Domingo,Caloocan,Drive-Thru,Softdrinks,GCash,Ate Cora,5,30,150,05/12/2024,4:10:02
+TXN-00772,Gina Manalo,Pasay,Drive-Thru,Pares w/ Rice,Food Panda,Kuya Rico,4,105,420,01/05/2024,13:37:06
+TXN-00773,Isabel Domingo,Pasig,Take-Out,Beef Mami,GCash,Mang Ben,2,90,180,13/08/2024,21:35:55
+TXN-00774,Gina Ong,Caloocan,Take-Out,Softdrinks,Maya,Ate Liza,2,30,60,16/06/2024,6:29:23
+TXN-00775,Ana Flores,Pasay,Take-Out,Softdrinks,GrabFood,Mang Tomas,5,30,150,06/10/2024,15:40:17
+TXN-00776,Luisa Hernandez,Marikina,Delivery,Kikiam,GCash,Ate Nena,4,25,100,08/06/2024,23:08:39
+TXN-00777,Juan Ong,Mandaluyong,Delivery,Pares w/ Mami,Food Panda,Ate Cora,2,120,240,12/03/2024,23:57:43
+TXN-00778,Elena Lopez,Marikina,Dine-In,Pares Special,Maya,Ate Liza,2,150,300,19/08/2024,20:29:04
+TXN-00779,Rowena Manalo,Taguig,Delivery,Extra Rice,GCash,Kuya Joel,2,15,30,14/07/2024,8:00:16
+TXN-00780,Rosa Mendoza,Caloocan,Dine-In,Extra Rice,Credit Card,Mang Tomas,4,15,60,23/02/2024,15:42:41
+TXN-00781,Lourdes Domingo,Caloocan,Take-Out,Siopao,Cash,Kuya Rico,4,35,140,27/03/2024,16:21:20
+TXN-00782,Ronnie Villanueva,Pasig,Drive-Thru,Extra Rice,GCash,Kuya Joel,5,15,75,09/07/2024,12:35:55
+TXN-00783,Lourdes Co,Taguig,Delivery,Pares Bilao,Credit Card,Ate Cora,1,450,450,24/08/2024,8:19:04
+TXN-00784,Diego Salazar,Marikina,Dine-In,Pares Special,Food Panda,Ate Liza,5,150,750,27/07/2024,11:22:03
+TXN-00785,Arnold Reyes,Caloocan,Drive-Thru,Extra Rice,GrabFood,Mang Tomas,4,15,60,17/11/2024,10:17:34
+TXN-00786,Dante Salazar,Quezon City,Take-Out,Softdrinks,Maya,Ate Maria,4,30,120,19/07/2024,16:38:57
+TXN-00787,Efren Bautista,Taguig,Take-Out,Pares Bilao,Credit Card,Mang Ben,3,450,1350,27/10/2024,17:11:32
+TXN-00788,Diego Chua,Caloocan,Drive-Thru,Pares Special,GrabFood,Ate Maria,1,150,150,25/09/2024,4:49:39
+TXN-00789,Rosa Ong,Mandaluyong,Take-Out,Pares w/ Mami,Credit Card,Kuya Joel,5,120,600,14/02/2024,4:50:08
+TXN-00790,Rosa Hernandez,Mandaluyong,Take-Out,Kikiam,Credit Card,Ate Liza,4,25,100,10/01/2024,22:11:51
+TXN-00791,Bernard Go,Marikina,Take-Out,Siopao,GrabFood,Ate Liza,3,35,105,25/09/2024,21:16:25
+TXN-00792,Marco Salazar,Pasay,Dine-In,Pares w/ Mami,Food Panda,Kuya Joel,1,120,120,01/10/2024,12:30:36
+TXN-00793,Eduardo Soriano,Taguig,Dine-In,Softdrinks,GCash,Ate Grace,5,30,150,03/03/2024,8:22:22
+TXN-00794,Rowena Torres,Caloocan,Dine-In,Pares Special,Credit Card,Mang Ben,2,150,300,04/03/2024,5:06:21
+TXN-00795,Bernard Flores,Quezon City,Take-Out,Siopao,GCash,Mang Tomas,4,35,140,22/04/2024,9:37:46
+TXN-00796,Marco Pascual,Pasig,Drive-Thru,Pares Special,Food Panda,Mang Tomas,3,150,450,05/01/2024,23:47:04
+TXN-00797,Carlos Aguilar,Marikina,Drive-Thru,Pares Special,Credit Card,Kuya Joel,4,150,600,02/04/2024,15:11:13
+TXN-00798,Clara Santos,Caloocan,Delivery,Extra Rice,Food Panda,Mang Rudy,1,15,15,21/08/2024,17:44:40
+TXN-00799,Pedro Reyes,Marikina,Delivery,Beef Mami,Cash,Kuya Rico,1,90,90,13/03/2024,0:50:00
+TXN-00800,Clara Bautista,Pasay,Dine-In,Pares,Cash,Ate Liza,5,85,425,21/11/2024,16:51:38
+TXN-00801,Sheila Bautista,Mandaluyong,Take-Out,Pares Bilao,Credit Card,Ate Cora,2,450,900,03/03/2024,21:45:11
+TXN-00802,Dante Bautista,Pasay,Delivery,Kikiam,Credit Card,Ate Liza,1,25,25,06/02/2024,9:59:59
+TXN-00803,Luisa Pascual,Caloocan,Dine-In,Pares Bilao,GrabFood,Mang Ben,5,450,2250,26/01/2024,11:09:10
+TXN-00804,Diego Mendoza,Marikina,Take-Out,Kikiam,Food Panda,Mang Tomas,5,25,125,09/06/2024,22:30:11
+TXN-00805,Bernard Navarro,Quezon City,Drive-Thru,Pares w/ Mami,GrabFood,Ate Cora,5,120,600,10/10/2024,15:33:45
+TXN-00806,Rowena Villanueva,Pasay,Delivery,Siopao,GCash,Ate Cora,4,35,140,24/08/2024,16:50:34
+TXN-00807,Lourdes Salazar,Taguig,Drive-Thru,Pares Special,GCash,Ate Cora,4,150,600,21/07/2024,2:00:32
+TXN-00808,Juan Garcia,Quezon City,Drive-Thru,Beef Mami,GrabFood,Ate Liza,3,90,270,16/03/2024,10:04:02
+TXN-00809,Carla Reyes,Pasay,Delivery,Beef Mami,Food Panda,Ate Nena,5,90,450,10/06/2024,6:39:04
+TXN-00810,Luisa Ramos,Pasig,Dine-In,Pares,Maya,Mang Ben,2,85,170,25/09/2024,5:25:30
+TXN-00811,Dante Santos,Quezon City,Delivery,Softdrinks,Maya,Kuya Joel,5,30,150,06/05/2024,1:11:20
+TXN-00812,Efren Flores,Caloocan,Delivery,Pares Special,Maya,Ate Maria,5,150,750,12/01/2024,13:23:37
+TXN-00813,Pedro Pascual,Caloocan,Drive-Thru,Extra Rice,Food Panda,Ate Grace,1,15,15,07/09/2024,23:54:53
+TXN-00814,Lourdes Reyes,Pasig,Delivery,Extra Rice,Food Panda,Ate Grace,4,15,60,26/12/2024,13:37:45
+TXN-00815,Carlos Aguilar,Marikina,Delivery,Softdrinks,Maya,Ate Liza,5,30,150,08/01/2024,12:28:06
+TXN-00816,Juan Villanueva,Taguig,Take-Out,Pares w/ Rice,Food Panda,Ate Cora,3,105,315,22/11/2024,18:15:24
+TXN-00817,Ana Chan,Pasig,Delivery,Pares Bilao,GrabFood,Ate Grace,2,450,900,19/08/2024,9:35:25
+TXN-00818,Jose Pascual,Caloocan,Delivery,Pares,Credit Card,Mang Ben,3,85,255,09/06/2024,23:32:38
+TXN-00819,Rosa Garcia,Pasay,Dine-In,Beef Mami,GCash,Ate Liza,5,90,450,27/04/2024,15:48:38
+TXN-00820,Maricel Pascual,Mandaluyong,Take-Out,Extra Rice,GCash,Ate Grace,5,15,75,10/01/2024,22:24:32
+TXN-00821,Dante Villanueva,Caloocan,Dine-In,Extra Rice,Food Panda,Kuya Rico,5,15,75,30/04/2024,18:45:10
+TXN-00822,Eduardo Lim,Pasig,Dine-In,Beef Mami,Cash,Mang Ben,1,90,90,27/06/2024,15:37:26
+TXN-00823,Jose Villanueva,Taguig,Dine-In,Pares,Cash,Mang Rudy,5,85,425,04/12/2024,20:27:53
+TXN-00824,Dante Bautista,Marikina,Take-Out,Siopao,Maya,Ate Nena,1,35,35,12/08/2024,13:14:52
+TXN-00825,Isabel Villanueva,Pasig,Drive-Thru,Beef Mami,GrabFood,Ate Liza,3,90,270,17/04/2024,16:33:38
+TXN-00826,Miguel Garcia,Quezon City,Dine-In,Siopao,GCash,Mang Rudy,2,35,70,02/03/2024,9:58:09
+TXN-00827,Miguel Torres,Marikina,Delivery,Kikiam,Food Panda,Ate Nena,5,25,125,03/05/2024,22:29:40
+TXN-00828,Clara Chua,Pasay,Drive-Thru,Pares w/ Rice,Cash,Kuya Rico,1,105,105,01/05/2024,4:14:57
+TXN-00829,Sheila Reyes,Quezon City,Drive-Thru,Pares,Cash,Ate Liza,4,85,340,17/12/2024,1:17:43
+TXN-00830,Ronnie Manalo,Mandaluyong,Drive-Thru,Pares Bilao,Food Panda,Ate Grace,4,450,1800,10/03/2024,18:14:32
+TXN-00831,Carlos Lim,Pasig,Dine-In,Siopao,Credit Card,Ate Cora,3,35,105,13/11/2024,17:06:41
+TXN-00832,Maricel Go,Marikina,Drive-Thru,Pares w/ Rice,Cash,Ate Maria,1,105,105,11/11/2024,22:19:14
+TXN-00833,Elena Lopez,Caloocan,Delivery,Siopao,Maya,Kuya Joel,4,35,140,01/07/2024,23:48:19
+TXN-00834,Rowena Chua,Pasay,Drive-Thru,Pares w/ Rice,Credit Card,Mang Tomas,3,105,315,02/11/2024,13:57:01
+TXN-00835,Sofia Pascual,Taguig,Take-Out,Pares w/ Mami,Maya,Ate Grace,4,120,480,14/02/2024,2:11:01
+TXN-00836,Diego Garcia,Taguig,Dine-In,Pares Special,Maya,Mang Rudy,5,150,750,19/02/2024,17:23:53
+TXN-00837,Marco Aquino,Mandaluyong,Drive-Thru,Pares w/ Mami,GCash,Ate Cora,3,120,360,26/07/2024,3:32:54
+TXN-00838,Nina Aquino,Quezon City,Delivery,Beef Mami,GCash,Ate Cora,5,90,450,03/03/2024,0:10:35
+TXN-00839,Maricel Villanueva,Mandaluyong,Take-Out,Pares Bilao,GCash,Ate Liza,4,450,1800,08/08/2024,12:47:29
+TXN-00840,Felix Manalo,Taguig,Delivery,Pares Special,Food Panda,Ate Liza,4,150,600,14/02/2024,15:33:58
+TXN-00841,Eduardo Cruz,Mandaluyong,Dine-In,Extra Rice,GrabFood,Ate Cora,2,15,30,29/04/2024,21:06:03
+TXN-00842,Bernard Domingo,Quezon City,Dine-In,Pares Bilao,GCash,Kuya Rico,3,450,1350,11/07/2024,5:09:52
+TXN-00843,Pedro Domingo,Caloocan,Drive-Thru,Pares Special,Food Panda,Mang Ben,1,150,150,21/10/2024,6:28:32
+TXN-00844,Marco Mendoza,Caloocan,Delivery,Pares Bilao,Maya,Ate Cora,5,450,2250,12/08/2024,16:42:40
+TXN-00845,Gina Castillo,Quezon City,Dine-In,Siopao,Food Panda,Mang Rudy,4,35,140,06/10/2024,0:17:56
+TXN-00846,Luisa Reyes,Pasay,Dine-In,Pares Bilao,Cash,Mang Rudy,2,450,900,27/11/2024,7:55:27
+TXN-00847,Luisa Chan,Quezon City,Take-Out,Kikiam,Credit Card,Ate Cora,1,25,25,30/11/2024,17:24:42
+TXN-00848,Eduardo Aquino,Taguig,Drive-Thru,Pares Bilao,Food Panda,Ate Nena,3,450,1350,03/10/2024,16:12:40
+TXN-00849,Carlos Soriano,Taguig,Delivery,Pares w/ Rice,Credit Card,Kuya Rico,4,105,420,24/02/2024,6:12:56
+TXN-00850,Juan Cruz,Marikina,Dine-In,Siopao,GCash,Ate Maria,2,35,70,22/02/2024,9:33:23
+TXN-00851,Pedro Salazar,Pasig,Drive-Thru,Pares Bilao,Credit Card,Ate Cora,2,450,900,03/02/2024,3:07:13
+TXN-00852,Marco Navarro,Taguig,Drive-Thru,Pares Bilao,Credit Card,Ate Grace,5,450,2250,11/03/2024,1:49:58
+TXN-00853,Clara Santos,Mandaluyong,Drive-Thru,Beef Mami,GrabFood,Ate Nena,2,90,180,14/06/2024,5:09:38
+TXN-00854,Gina Soriano,Mandaluyong,Delivery,Softdrinks,Cash,Mang Tomas,3,30,90,08/06/2024,19:17:09
+TXN-00855,Sofia Garcia,Mandaluyong,Drive-Thru,Pares Special,GrabFood,Ate Liza,4,150,600,30/09/2024,23:58:53
+TXN-00856,Dante Ong,Pasay,Drive-Thru,Pares w/ Rice,Food Panda,Ate Liza,5,105,525,29/11/2024,23:43:43
+TXN-00857,Elena Pascual,Marikina,Dine-In,Softdrinks,GrabFood,Mang Rudy,5,30,150,04/02/2024,14:22:47
+TXN-00858,Maria Chua,Pasay,Dine-In,Pares Special,Credit Card,Ate Maria,3,150,450,26/08/2024,7:56:19
+TXN-00859,Lourdes Villanueva,Taguig,Delivery,Softdrinks,Maya,Mang Ben,4,30,120,11/08/2024,3:44:39
+TXN-00860,Gina Manalo,Marikina,Delivery,Pares w/ Rice,GrabFood,Ate Cora,1,105,105,27/09/2024,4:20:46
+TXN-00861,Nina Aguilar,Caloocan,Dine-In,Siopao,GrabFood,Mang Ben,1,35,35,01/09/2024,15:30:05
+TXN-00862,Nina Cruz,Caloocan,Dine-In,Pares Special,Maya,Mang Ben,1,150,150,21/04/2024,15:18:56
+TXN-00863,Miguel Chan,Pasay,Dine-In,Pares w/ Rice,GrabFood,Ate Liza,5,105,525,19/04/2024,8:50:53
+TXN-00864,Felix Tan,Caloocan,Drive-Thru,Pares Special,Maya,Kuya Rico,2,150,300,19/12/2024,17:02:25
+TXN-00865,Rosa Sy,Mandaluyong,Dine-In,Siopao,Maya,Ate Liza,2,35,70,07/07/2024,13:46:05
+TXN-00866,Efren Torres,Pasig,Drive-Thru,Pares w/ Rice,Credit Card,Kuya Joel,5,105,525,28/12/2024,22:58:08
+TXN-00867,Bernard Flores,Caloocan,Delivery,Beef Mami,Cash,Mang Ben,4,90,360,09/10/2024,4:48:07
+TXN-00868,Marco Aquino,Taguig,Delivery,Pares w/ Mami,Credit Card,Mang Rudy,1,120,120,06/03/2024,8:08:56
+TXN-00869,Ronnie Aquino,Taguig,Delivery,Beef Mami,GCash,Mang Rudy,4,90,360,22/09/2024,16:46:28
+TXN-00870,Gina Sy,Taguig,Drive-Thru,Pares Bilao,GrabFood,Ate Grace,1,450,450,22/04/2024,9:44:18
+TXN-00871,Gina Soriano,Marikina,Delivery,Softdrinks,Credit Card,Ate Cora,1,30,30,08/02/2024,1:30:04
+TXN-00872,Miguel Sy,Quezon City,Delivery,Siopao,GrabFood,Ate Cora,3,35,105,15/04/2024,5:37:19
+TXN-00873,Sheila Tan,Caloocan,Take-Out,Pares Bilao,Food Panda,Ate Grace,4,450,1800,27/10/2024,12:17:23
+TXN-00874,Juan Domingo,Quezon City,Dine-In,Pares w/ Rice,Cash,Kuya Joel,3,105,315,31/07/2024,22:07:08
+TXN-00875,Sheila Hernandez,Pasay,Take-Out,Pares w/ Mami,GrabFood,Mang Ben,5,120,600,10/02/2024,14:29:09
+TXN-00876,Juan Manalo,Quezon City,Dine-In,Siopao,Food Panda,Ate Nena,2,35,70,14/01/2024,11:17:32
+TXN-00877,Ana Cruz,Pasig,Take-Out,Pares Special,Credit Card,Ate Cora,1,150,150,02/10/2024,5:44:17
+TXN-00878,Rosa Ramos,Pasay,Drive-Thru,Pares w/ Rice,GrabFood,Ate Liza,1,105,105,27/09/2024,9:57:42
+TXN-00879,Carla Lim,Marikina,Delivery,Extra Rice,Maya,Kuya Rico,3,15,45,26/10/2024,0:56:48
+TXN-00880,Maria Aquino,Taguig,Delivery,Pares w/ Mami,Cash,Mang Ben,3,120,360,29/10/2024,1:09:08
+TXN-00881,Jose Pascual,Caloocan,Drive-Thru,Siopao,GCash,Ate Maria,2,35,70,20/06/2024,8:27:18
+TXN-00882,Dante Dela Cruz,Caloocan,Dine-In,Pares w/ Mami,Credit Card,Mang Ben,2,120,240,29/07/2024,5:03:24
+TXN-00883,Jose Aguilar,Marikina,Delivery,Pares w/ Mami,Credit Card,Mang Tomas,1,120,120,29/01/2024,13:39:32
+TXN-00884,Bernard Santos,Quezon City,Drive-Thru,Extra Rice,Maya,Kuya Rico,2,15,30,10/09/2024,19:08:45
+TXN-00885,Juan Navarro,Marikina,Drive-Thru,Kikiam,Credit Card,Kuya Joel,4,25,100,11/08/2024,10:02:07
+TXN-00886,Elena Santos,Taguig,Drive-Thru,Pares Bilao,Cash,Ate Cora,1,450,450,29/07/2024,0:21:52
+TXN-00887,Sheila Bautista,Taguig,Dine-In,Softdrinks,GrabFood,Ate Liza,3,30,90,09/05/2024,17:53:00
+TXN-00888,Ramon Cruz,Pasig,Drive-Thru,Kikiam,Maya,Ate Nena,5,25,125,27/11/2024,15:43:28
+TXN-00889,Eduardo Domingo,Caloocan,Delivery,Pares w/ Rice,GrabFood,Kuya Joel,5,105,525,16/01/2024,12:35:35
+TXN-00890,Jose Chua,Marikina,Drive-Thru,Pares w/ Mami,GrabFood,Ate Nena,3,120,360,08/07/2024,4:32:30
+TXN-00891,Juan Tan,Mandaluyong,Take-Out,Pares w/ Rice,Credit Card,Kuya Joel,1,105,105,16/03/2024,5:45:16
+TXN-00892,Luisa Pascual,Mandaluyong,Drive-Thru,Pares w/ Mami,Cash,Mang Tomas,5,120,600,07/09/2024,2:59:37
+TXN-00893,Maricel Tan,Quezon City,Drive-Thru,Kikiam,Cash,Ate Nena,1,25,25,11/05/2024,9:45:55
+TXN-00894,Sheila Chan,Pasig,Take-Out,Softdrinks,GrabFood,Ate Cora,4,30,120,31/12/2024,8:16:18
+TXN-00895,Lourdes Torres,Taguig,Dine-In,Beef Mami,Credit Card,Ate Cora,1,90,90,15/01/2024,13:43:29
+TXN-00896,Bernard Torres,Quezon City,Take-Out,Pares,GrabFood,Mang Tomas,2,85,170,29/09/2024,14:33:36
+TXN-00897,Clara Flores,Pasig,Dine-In,Siopao,Cash,Ate Liza,1,35,35,26/06/2024,9:56:54
+TXN-00898,Clara Lopez,Quezon City,Take-Out,Extra Rice,Credit Card,Ate Grace,5,15,75,06/11/2024,14:51:10
+TXN-00899,Sheila Aguilar,Mandaluyong,Take-Out,Pares Bilao,Maya,Ate Nena,3,450,1350,17/02/2024,3:57:37
+TXN-00900,Ramon Cruz,Quezon City,Delivery,Pares,GCash,Kuya Joel,5,85,425,08/03/2024,14:38:57
+TXN-00901,Rosa Hernandez,Caloocan,Dine-In,Pares w/ Rice,GCash,Ate Liza,3,105,315,03/08/2024,4:08:02
+TXN-00902,Rosa Santos,Taguig,Dine-In,Pares Special,Cash,Mang Tomas,4,150,600,29/10/2024,6:19:54
+TXN-00903,Bernard Aguilar,Pasay,Drive-Thru,Pares w/ Rice,GrabFood,Ate Maria,1,105,105,01/10/2024,17:18:21
+TXN-00904,Bernard Ramos,Mandaluyong,Drive-Thru,Pares w/ Rice,Credit Card,Ate Nena,2,105,210,25/02/2024,19:40:31
+TXN-00905,Maria Manalo,Caloocan,Drive-Thru,Pares w/ Rice,Food Panda,Ate Liza,5,105,525,25/09/2024,20:51:53
+TXN-00906,Juan Soriano,Caloocan,Take-Out,Siopao,Cash,Mang Rudy,3,35,105,11/06/2024,21:22:02
+TXN-00907,Rowena Ong,Mandaluyong,Take-Out,Pares w/ Mami,Credit Card,Ate Nena,5,120,600,20/05/2024,19:09:52
+TXN-00908,Ana Sy,Caloocan,Drive-Thru,Siopao,Credit Card,Kuya Rico,1,35,35,16/03/2024,11:35:30
+TXN-00909,Bernard Castillo,Pasay,Take-Out,Pares w/ Rice,Credit Card,Mang Ben,1,105,105,22/01/2024,5:34:25
+TXN-00910,Arnold Ong,Taguig,Dine-In,Kikiam,Cash,Mang Tomas,5,25,125,08/11/2024,22:34:34
+TXN-00911,Maricel Santos,Taguig,Dine-In,Softdrinks,Cash,Ate Nena,2,30,60,02/03/2024,15:05:30
+TXN-00912,Ramon Dela Cruz,Caloocan,Delivery,Extra Rice,GCash,Ate Liza,5,15,75,13/08/2024,9:46:17
+TXN-00913,Elena Tan,Taguig,Take-Out,Kikiam,Credit Card,Ate Nena,2,25,50,08/02/2024,8:01:26
+TXN-00914,Nina Reyes,Taguig,Take-Out,Pares w/ Mami,GCash,Ate Cora,4,120,480,15/08/2024,11:27:18
+TXN-00915,Sofia Torres,Taguig,Take-Out,Extra Rice,GrabFood,Ate Grace,2,15,30,30/05/2024,16:10:48
+TXN-00916,Pedro Reyes,Marikina,Dine-In,Siopao,Maya,Kuya Rico,2,35,70,10/05/2024,16:44:03
+TXN-00917,Carla Flores,Pasig,Delivery,Pares w/ Mami,GCash,Mang Ben,4,120,480,27/06/2024,8:15:55
+TXN-00918,Maricel Salazar,Mandaluyong,Take-Out,Pares Special,Food Panda,Mang Rudy,2,150,300,02/11/2024,21:06:39
+TXN-00919,Rowena Navarro,Taguig,Take-Out,Beef Mami,Food Panda,Ate Maria,1,90,90,09/06/2024,3:17:10
+TXN-00920,Lourdes Dela Cruz,Marikina,Take-Out,Extra Rice,GCash,Ate Grace,3,15,45,06/01/2024,21:11:08
+TXN-00921,Arnold Go,Mandaluyong,Take-Out,Pares Bilao,Food Panda,Mang Tomas,5,450,2250,27/03/2024,14:58:47
+TXN-00922,Nina Tan,Pasig,Dine-In,Pares Bilao,Credit Card,Mang Rudy,1,450,450,16/01/2024,19:22:26
+TXN-00923,Maricel Lim,Pasig,Dine-In,Pares Bilao,Credit Card,Ate Maria,4,450,1800,10/11/2024,17:06:17
+TXN-00924,Dante Santos,Marikina,Drive-Thru,Beef Mami,GCash,Kuya Rico,1,90,90,05/08/2024,3:28:32
+TXN-00925,Bernard Cruz,Quezon City,Drive-Thru,Kikiam,GrabFood,Mang Ben,3,25,75,03/04/2024,2:13:22
+TXN-00926,Felix Tan,Mandaluyong,Dine-In,Pares w/ Rice,Credit Card,Ate Maria,4,105,420,29/11/2024,10:24:49
+TXN-00927,Maricel Chan,Pasay,Drive-Thru,Pares w/ Rice,GrabFood,Mang Tomas,4,105,420,13/03/2024,1:49:09
+TXN-00928,Ronnie Villanueva,Mandaluyong,Dine-In,Pares w/ Mami,Maya,Kuya Joel,4,120,480,13/12/2024,5:24:45
+TXN-00929,Felix Sy,Caloocan,Dine-In,Siopao,Food Panda,Ate Grace,5,35,175,29/07/2024,21:51:41
+TXN-00930,Sheila Castillo,Quezon City,Dine-In,Pares,Credit Card,Ate Grace,5,85,425,19/12/2024,15:51:11
+TXN-00931,Sofia Castillo,Caloocan,Dine-In,Extra Rice,Food Panda,Ate Nena,5,15,75,17/01/2024,2:58:35
+TXN-00932,Isabel Garcia,Marikina,Drive-Thru,Pares w/ Rice,GrabFood,Ate Cora,3,105,315,02/04/2024,22:13:04
+TXN-00933,Sofia Chua,Pasay,Drive-Thru,Beef Mami,Maya,Mang Tomas,2,90,180,04/05/2024,16:56:21
+TXN-00934,Marco Pascual,Mandaluyong,Dine-In,Pares w/ Mami,Credit Card,Mang Rudy,3,120,360,14/05/2024,7:44:41
+TXN-00935,Clara Castillo,Pasig,Dine-In,Softdrinks,GCash,Ate Maria,3,30,90,24/06/2024,18:44:37
+TXN-00936,Arnold Flores,Pasay,Dine-In,Pares w/ Mami,Cash,Kuya Rico,1,120,120,31/05/2024,23:25:29
+TXN-00937,Pedro Pascual,Caloocan,Take-Out,Siopao,Food Panda,Mang Tomas,1,35,35,27/09/2024,23:16:34
+TXN-00938,Isabel Go,Caloocan,Drive-Thru,Siopao,Maya,Kuya Joel,4,35,140,22/09/2024,6:27:37
+TXN-00939,Carlos Cruz,Quezon City,Take-Out,Extra Rice,Food Panda,Ate Grace,1,15,15,23/04/2024,11:08:00
+TXN-00940,Bernard Salazar,Pasig,Delivery,Pares Bilao,Credit Card,Ate Cora,5,450,2250,13/05/2024,9:03:26
+TXN-00941,Marco Bautista,Mandaluyong,Take-Out,Softdrinks,Maya,Kuya Rico,5,30,150,22/06/2024,4:05:22
+TXN-00942,Sofia Bautista,Pasig,Dine-In,Siopao,GCash,Ate Grace,2,35,70,07/07/2024,7:28:22
+TXN-00943,Clara Go,Caloocan,Delivery,Siopao,GCash,Kuya Rico,4,35,140,05/03/2024,20:36:58
+TXN-00944,Ana Reyes,Pasay,Take-Out,Pares w/ Rice,Credit Card,Mang Ben,2,105,210,02/04/2024,15:26:18
+TXN-00945,Isabel Lim,Quezon City,Delivery,Kikiam,Maya,Kuya Rico,2,25,50,20/03/2024,22:11:11
+TXN-00946,Rosa Soriano,Pasay,Dine-In,Kikiam,Cash,Kuya Joel,4,25,100,28/07/2024,21:55:16
+TXN-00947,Gina Villanueva,Caloocan,Dine-In,Extra Rice,GrabFood,Mang Rudy,2,15,30,27/06/2024,3:14:56
+TXN-00948,Ronnie Bautista,Taguig,Delivery,Softdrinks,Food Panda,Kuya Rico,3,30,90,08/09/2024,14:45:03
+TXN-00949,Ronnie Garcia,Marikina,Drive-Thru,Pares Special,Cash,Kuya Rico,4,150,600,11/05/2024,18:46:03
+TXN-00950,Juan Aquino,Mandaluyong,Take-Out,Softdrinks,Credit Card,Ate Grace,1,30,30,29/04/2024,21:32:03
+TXN-00951,Clara Salazar,Caloocan,Take-Out,Pares w/ Mami,Maya,Ate Nena,3,120,360,22/01/2024,14:57:02
+TXN-00952,Rowena Hernandez,Marikina,Dine-In,Pares,Food Panda,Kuya Joel,1,85,85,28/07/2024,8:21:58
+TXN-00953,Clara Manalo,Mandaluyong,Dine-In,Beef Mami,GrabFood,Ate Grace,4,90,360,03/05/2024,15:43:02
+TXN-00954,Rowena Dela Cruz,Pasay,Drive-Thru,Pares Bilao,Maya,Mang Tomas,2,450,900,05/10/2024,7:15:57
+TXN-00955,Luisa Hernandez,Pasig,Dine-In,Siopao,GCash,Ate Maria,3,35,105,16/05/2024,16:51:58
+TXN-00956,Rosa Sy,Marikina,Drive-Thru,Pares Bilao,GrabFood,Kuya Joel,4,450,1800,22/04/2024,8:15:50
+TXN-00957,Jose Torres,Caloocan,Delivery,Pares w/ Rice,Credit Card,Mang Rudy,5,105,525,20/08/2024,11:09:53
+TXN-00958,Felix Ong,Taguig,Dine-In,Kikiam,Cash,Kuya Joel,1,25,25,28/12/2024,15:36:58
+TXN-00959,Isabel Hernandez,Marikina,Take-Out,Siopao,GCash,Kuya Rico,4,35,140,09/03/2024,4:07:15
+TXN-00960,Nina Reyes,Pasig,Delivery,Pares Bilao,Food Panda,Mang Ben,3,450,1350,03/08/2024,8:24:50
+TXN-00961,Marco Lopez,Quezon City,Dine-In,Extra Rice,GCash,Mang Ben,5,15,75,14/10/2024,13:57:28
+TXN-00962,Bernard Domingo,Pasay,Drive-Thru,Siopao,GCash,Ate Maria,4,35,140,18/02/2024,11:24:46
+TXN-00963,Dante Ramos,Taguig,Dine-In,Beef Mami,Food Panda,Ate Grace,1,90,90,16/02/2024,14:27:57
+TXN-00964,Carla Chan,Pasay,Drive-Thru,Pares Special,GrabFood,Ate Liza,4,150,600,07/08/2024,21:32:14
+TXN-00965,Felix Santos,Pasig,Delivery,Kikiam,GCash,Ate Cora,5,25,125,11/10/2024,21:39:24
+TXN-00966,Marco Chua,Marikina,Take-Out,Pares,Maya,Kuya Rico,2,85,170,04/05/2024,9:38:38
+TXN-00967,Carla Salazar,Pasay,Dine-In,Pares,Maya,Mang Ben,3,85,255,20/05/2024,12:17:14
+TXN-00968,Carlos Ong,Marikina,Take-Out,Softdrinks,Cash,Ate Cora,1,30,30,18/07/2024,19:34:58
+TXN-00969,Rowena Villanueva,Pasig,Delivery,Pares w/ Rice,Maya,Ate Grace,5,105,525,05/05/2024,12:54:49
+TXN-00970,Sofia Co,Caloocan,Dine-In,Pares w/ Mami,GCash,Mang Rudy,5,120,600,13/08/2024,12:25:35
+TXN-00971,Nina Dela Cruz,Pasay,Take-Out,Siopao,Cash,Ate Nena,3,35,105,29/10/2024,17:00:54
+TXN-00972,Efren Mendoza,Pasig,Dine-In,Pares w/ Rice,Credit Card,Ate Maria,5,105,525,27/03/2024,2:55:37
+TXN-00973,Pedro Go,Quezon City,Drive-Thru,Pares w/ Mami,Maya,Mang Ben,1,120,120,14/11/2024,6:11:10
+TXN-00974,Marco Chua,Mandaluyong,Delivery,Kikiam,GCash,Mang Ben,2,25,50,13/11/2024,13:21:09
+TXN-00975,Pedro Chan,Marikina,Take-Out,Pares,GrabFood,Ate Nena,1,85,85,27/03/2024,14:31:31
+TXN-00976,Pedro Cruz,Taguig,Dine-In,Siopao,Cash,Mang Tomas,2,35,70,22/03/2024,17:51:35
+TXN-00977,Carlos Garcia,Quezon City,Dine-In,Extra Rice,Credit Card,Ate Liza,4,15,60,17/01/2024,18:17:11
+TXN-00978,Luisa Domingo,Quezon City,Dine-In,Siopao,Cash,Ate Cora,1,35,35,26/01/2024,23:28:12
+TXN-00979,Carlos Flores,Marikina,Delivery,Beef Mami,Cash,Ate Liza,5,90,450,16/12/2024,5:33:30
+TXN-00980,Sofia Castillo,Caloocan,Take-Out,Pares w/ Rice,Food Panda,Ate Cora,3,105,315,13/08/2024,9:40:27
+TXN-00981,Felix Ong,Quezon City,Take-Out,Pares w/ Mami,GrabFood,Ate Nena,1,120,120,14/11/2024,13:05:59
+TXN-00982,Dante Soriano,Quezon City,Dine-In,Siopao,GCash,Mang Rudy,2,35,70,16/12/2024,10:04:58
+TXN-00983,Felix Flores,Taguig,Dine-In,Extra Rice,GCash,Ate Grace,3,15,45,28/09/2024,9:04:13
+TXN-00984,Diego Lopez,Taguig,Dine-In,Pares Bilao,Maya,Ate Liza,4,450,1800,24/03/2024,11:10:42
+TXN-00985,Pedro Pascual,Pasig,Delivery,Extra Rice,GrabFood,Mang Ben,1,15,15,21/07/2024,2:12:43
+TXN-00986,Ramon Pascual,Quezon City,Drive-Thru,Softdrinks,Maya,Ate Maria,1,30,30,02/02/2024,4:36:23
+TXN-00987,Efren Hernandez,Caloocan,Drive-Thru,Pares Special,Maya,Kuya Joel,3,150,450,24/09/2024,1:44:16
+TXN-00988,Efren Sy,Taguig,Delivery,Beef Mami,GCash,Mang Tomas,1,90,90,13/12/2024,17:43:03
+TXN-00989,Marco Navarro,Marikina,Dine-In,Extra Rice,Cash,Kuya Rico,1,15,15,03/06/2024,4:26:02
+TXN-00990,Felix Garcia,Marikina,Take-Out,Pares Bilao,Cash,Ate Grace,4,450,1800,27/09/2024,4:12:55
+TXN-00991,Clara Chan,Taguig,Dine-In,Beef Mami,GCash,Kuya Joel,3,90,270,19/03/2024,0:35:27
+TXN-00992,Ronnie Ong,Mandaluyong,Delivery,Extra Rice,GrabFood,Kuya Joel,3,15,45,24/10/2024,6:36:40
+TXN-00993,Clara Aquino,Taguig,Delivery,Kikiam,GCash,Ate Maria,4,25,100,16/09/2024,3:52:48
+TXN-00994,Nina Pascual,Caloocan,Take-Out,Pares w/ Mami,Cash,Ate Liza,1,120,120,07/04/2024,14:35:55
+TXN-00995,Sheila Santos,Caloocan,Drive-Thru,Pares,Food Panda,Ate Grace,1,85,85,12/07/2024,16:57:13
+TXN-00996,Clara Garcia,Pasig,Dine-In,Pares w/ Rice,GrabFood,Mang Rudy,3,105,315,29/08/2024,19:09:01
+TXN-00997,Luisa Domingo,Taguig,Drive-Thru,Extra Rice,Food Panda,Mang Ben,4,15,60,19/03/2024,16:08:25
+TXN-00998,Rowena Soriano,Mandaluyong,Dine-In,Softdrinks,Cash,Kuya Joel,3,30,90,10/11/2024,14:54:55
+TXN-00999,Ramon Chan,Taguig,Drive-Thru,Pares w/ Mami,Credit Card,Mang Tomas,4,120,480,24/06/2024,1:22:50
+TXN-01000,Sheila Chan,Pasig,Delivery,Pares,GrabFood,Kuya Rico,2,85,170,04/08/2024,10:30:29
+TXN-01001,Luisa Lim,Taguig,Drive-Thru,Extra Rice,Cash,Ate Cora,4,15,60,22/02/2024,11:31:16
+TXN-01002,Isabel Aguilar,Taguig,Drive-Thru,Extra Rice,Food Panda,Kuya Rico,5,15,75,23/09/2024,10:09:00
+TXN-01003,Miguel Pascual,Mandaluyong,Drive-Thru,Softdrinks,Food Panda,Ate Grace,1,30,30,01/06/2024,5:58:15
+TXN-01004,Juan Aguilar,Quezon City,Take-Out,Siopao,Maya,Ate Grace,3,35,105,25/01/2024,2:30:46
+TXN-01005,Arnold Salazar,Pasay,Drive-Thru,Pares Special,Cash,Kuya Joel,1,150,150,24/10/2024,10:07:30
+TXN-01006,Sofia Reyes,Marikina,Take-Out,Kikiam,GCash,Ate Nena,3,25,75,09/06/2024,5:27:43
+TXN-01007,Gina Lim,Quezon City,Delivery,Siopao,Cash,Ate Grace,5,35,175,03/02/2024,5:42:51
+TXN-01008,Ramon Reyes,Taguig,Drive-Thru,Pares w/ Rice,Food Panda,Mang Rudy,1,105,105,28/07/2024,8:24:30
+TXN-01009,Ronnie Pascual,Mandaluyong,Dine-In,Pares Bilao,Maya,Kuya Joel,3,450,1350,09/01/2024,4:09:46
+TXN-01010,Felix Garcia,Pasig,Drive-Thru,Pares Special,Cash,Ate Nena,4,150,600,05/05/2024,11:11:05
+TXN-01011,Maricel Ong,Marikina,Delivery,Kikiam,GCash,Ate Cora,4,25,100,14/07/2024,12:08:32
+TXN-01012,Carlos Pascual,Marikina,Dine-In,Siopao,Food Panda,Ate Nena,3,35,105,18/06/2024,13:43:54
+TXN-01013,Luisa Aguilar,Taguig,Take-Out,Siopao,Food Panda,Ate Liza,3,35,105,19/01/2024,17:01:27
+TXN-01014,Ramon Ramos,Quezon City,Drive-Thru,Pares Special,Credit Card,Ate Nena,1,150,150,18/08/2024,2:34:42
+TXN-01015,Efren Bautista,Mandaluyong,Delivery,Kikiam,Credit Card,Mang Rudy,1,25,25,10/09/2024,6:45:47
+TXN-01016,Eduardo Ramos,Mandaluyong,Drive-Thru,Kikiam,GrabFood,Mang Rudy,2,25,50,10/06/2024,3:41:19
+TXN-01017,Ronnie Navarro,Pasig,Take-Out,Pares w/ Rice,Food Panda,Ate Maria,1,105,105,01/09/2024,1:55:46
+TXN-01018,Gina Salazar,Mandaluyong,Drive-Thru,Beef Mami,Food Panda,Mang Tomas,4,90,360,14/04/2024,7:20:38
+TXN-01019,Marco Torres,Caloocan,Take-Out,Softdrinks,GrabFood,Mang Ben,2,30,60,21/05/2024,17:17:09
+TXN-01020,Rowena Co,Quezon City,Take-Out,Pares Bilao,Credit Card,Mang Ben,4,450,1800,04/05/2024,0:03:46
+TXN-01021,Sheila Manalo,Caloocan,Drive-Thru,Siopao,GCash,Ate Liza,2,35,70,09/04/2024,20:15:21
+TXN-01022,Elena Sy,Pasig,Delivery,Pares w/ Rice,Credit Card,Ate Maria,2,105,210,12/01/2024,0:13:17
+TXN-01023,Bernard Chua,Quezon City,Take-Out,Softdrinks,GCash,Mang Ben,4,30,120,13/06/2024,3:30:12
+TXN-01024,Maricel Sy,Pasay,Take-Out,Pares w/ Rice,GrabFood,Mang Tomas,1,105,105,10/04/2024,14:25:59
+TXN-01025,Rowena Chua,Quezon City,Delivery,Extra Rice,Food Panda,Mang Ben,1,15,15,22/01/2024,17:41:15
+TXN-01026,Sofia Domingo,Marikina,Dine-In,Pares w/ Mami,Credit Card,Kuya Rico,4,120,480,14/12/2024,12:31:56
+TXN-01027,Lourdes Navarro,Quezon City,Delivery,Beef Mami,Credit Card,Ate Liza,1,90,90,09/08/2024,23:51:27
+TXN-01028,Dante Sy,Pasay,Delivery,Beef Mami,Food Panda,Kuya Joel,5,90,450,17/02/2024,17:42:09
+TXN-01029,Pedro Garcia,Caloocan,Take-Out,Beef Mami,Maya,Ate Maria,4,90,360,25/03/2024,21:59:07
+TXN-01030,Felix Reyes,Taguig,Delivery,Pares Bilao,GrabFood,Ate Liza,3,450,1350,01/12/2024,8:48:37
+TXN-01031,Nina Domingo,Caloocan,Delivery,Kikiam,GCash,Ate Grace,5,25,125,13/06/2024,19:55:41
+TXN-01032,Luisa Santos,Marikina,Dine-In,Extra Rice,GrabFood,Mang Tomas,3,15,45,15/11/2024,5:40:48
+TXN-01033,Eduardo Bautista,Marikina,Delivery,Beef Mami,GrabFood,Ate Liza,3,90,270,02/08/2024,21:47:50
+TXN-01034,Marco Aquino,Quezon City,Drive-Thru,Softdrinks,Maya,Mang Ben,2,30,60,29/11/2024,7:51:02
+TXN-01035,Carlos Chan,Caloocan,Drive-Thru,Pares w/ Mami,GrabFood,Ate Grace,2,120,240,25/04/2024,18:10:56
+TXN-01036,Rowena Cruz,Pasig,Drive-Thru,Pares Bilao,Credit Card,Kuya Joel,1,450,450,16/04/2024,16:12:19
+TXN-01037,Gina Co,Quezon City,Take-Out,Kikiam,GrabFood,Mang Ben,4,25,100,06/12/2024,18:00:24
+TXN-01038,Carla Manalo,Marikina,Delivery,Softdrinks,Credit Card,Mang Tomas,1,30,30,16/05/2024,21:32:19
+TXN-01039,Marco Sy,Marikina,Take-Out,Pares,Cash,Kuya Joel,2,85,170,01/09/2024,23:28:58
+TXN-01040,Felix Cruz,Quezon City,Take-Out,Beef Mami,GCash,Mang Rudy,3,90,270,02/05/2024,2:05:56
+TXN-01041,Carla Sy,Pasay,Drive-Thru,Pares w/ Rice,Credit Card,Kuya Rico,5,105,525,23/09/2024,13:41:05
+TXN-01042,Felix Co,Pasay,Delivery,Siopao,GCash,Ate Liza,2,35,70,24/09/2024,5:39:20
+TXN-01043,Eduardo Chua,Taguig,Take-Out,Pares Bilao,Cash,Mang Tomas,3,450,1350,11/03/2024,21:19:50
+TXN-01044,Elena Go,Quezon City,Drive-Thru,Softdrinks,GCash,Mang Ben,5,30,150,31/08/2024,14:35:25
+TXN-01045,Clara Dela Cruz,Mandaluyong,Delivery,Pares w/ Rice,GCash,Ate Liza,1,105,105,04/06/2024,23:54:58
+TXN-01046,Ana Santos,Marikina,Drive-Thru,Kikiam,Credit Card,Ate Maria,2,25,50,08/08/2024,13:05:13
+TXN-01047,Carlos Mendoza,Pasig,Delivery,Pares w/ Mami,Maya,Ate Maria,2,120,240,04/10/2024,8:53:45
+TXN-01048,Rowena Mendoza,Mandaluyong,Take-Out,Pares Bilao,Maya,Ate Nena,2,450,900,16/06/2024,18:05:14
+TXN-01049,Maricel Torres,Quezon City,Delivery,Pares Bilao,Maya,Ate Nena,2,450,900,07/06/2024,21:43:14
+TXN-01050,Elena Castillo,Mandaluyong,Drive-Thru,Pares Special,Cash,Mang Tomas,4,150,600,18/12/2024,14:54:43
+TXN-01051,Ramon Lim,Taguig,Take-Out,Extra Rice,GrabFood,Kuya Joel,2,15,30,04/12/2024,16:26:30
+TXN-01052,Jose Garcia,Mandaluyong,Dine-In,Pares Bilao,Cash,Ate Grace,5,450,2250,09/04/2024,18:11:44
+TXN-01053,Sofia Manalo,Marikina,Dine-In,Beef Mami,Cash,Mang Ben,4,90,360,18/12/2024,23:17:05
+TXN-01054,Luisa Aquino,Marikina,Delivery,Softdrinks,GCash,Mang Rudy,5,30,150,28/05/2024,4:35:47
+TXN-01055,Miguel Flores,Mandaluyong,Drive-Thru,Pares,Maya,Ate Maria,5,85,425,10/03/2024,21:52:13
+TXN-01056,Ronnie Navarro,Taguig,Take-Out,Pares w/ Rice,Maya,Ate Liza,1,105,105,03/05/2024,11:36:44
+TXN-01057,Nina Chan,Pasig,Delivery,Kikiam,GrabFood,Ate Grace,1,25,25,19/02/2024,21:50:55
+TXN-01058,Arnold Ramos,Mandaluyong,Delivery,Pares Bilao,Food Panda,Ate Grace,3,450,1350,16/12/2024,20:38:15
+TXN-01059,Lourdes Pascual,Pasig,Take-Out,Pares Bilao,Food Panda,Ate Maria,2,450,900,02/05/2024,19:04:23
+TXN-01060,Maria Lopez,Caloocan,Dine-In,Pares,Credit Card,Mang Ben,2,85,170,27/02/2024,23:14:46
+TXN-01061,Ana Chua,Taguig,Dine-In,Pares w/ Rice,Credit Card,Ate Grace,4,105,420,18/06/2024,17:49:16
+TXN-01062,Nina Garcia,Pasig,Take-Out,Softdrinks,Cash,Ate Grace,4,30,120,27/06/2024,0:37:46
+TXN-01063,Luisa Flores,Pasig,Take-Out,Pares w/ Mami,GrabFood,Mang Rudy,2,120,240,03/12/2024,9:57:35
+TXN-01064,Sheila Aguilar,Caloocan,Dine-In,Siopao,Food Panda,Ate Cora,5,35,175,12/12/2024,5:44:19
+TXN-01065,Jose Lopez,Pasig,Drive-Thru,Pares w/ Rice,GrabFood,Ate Liza,4,105,420,23/12/2024,16:52:22
+TXN-01066,Sheila Domingo,Quezon City,Drive-Thru,Kikiam,Maya,Ate Cora,1,25,25,20/04/2024,15:41:35
+TXN-01067,Juan Cruz,Taguig,Drive-Thru,Pares w/ Mami,Credit Card,Mang Ben,3,120,360,29/02/2024,23:17:28
+TXN-01068,Maria Salazar,Mandaluyong,Drive-Thru,Pares Special,Maya,Ate Cora,1,150,150,08/05/2024,4:28:53
+TXN-01069,Maria Sy,Marikina,Delivery,Pares w/ Rice,Maya,Mang Tomas,2,105,210,01/12/2024,12:20:31
+TXN-01070,Eduardo Cruz,Taguig,Delivery,Pares w/ Mami,GCash,Ate Nena,5,120,600,22/08/2024,3:45:50
+TXN-01071,Rowena Mendoza,Caloocan,Drive-Thru,Pares Bilao,Credit Card,Mang Ben,1,450,450,09/01/2024,5:11:09
+TXN-01072,Nina Sy,Taguig,Delivery,Pares w/ Rice,GrabFood,Ate Cora,1,105,105,26/04/2024,4:39:23
+TXN-01073,Ana Co,Pasay,Take-Out,Pares w/ Rice,Credit Card,Ate Maria,3,105,315,15/09/2024,17:05:55
+TXN-01074,Felix Manalo,Taguig,Dine-In,Pares Bilao,Credit Card,Ate Grace,4,450,1800,14/04/2024,12:24:33
+TXN-01075,Bernard Dela Cruz,Quezon City,Dine-In,Pares Special,Food Panda,Ate Grace,2,150,300,17/06/2024,20:09:37
+TXN-01076,Sheila Lim,Caloocan,Drive-Thru,Extra Rice,Food Panda,Mang Rudy,2,15,30,08/09/2024,18:10:06
+TXN-01077,Carla Cruz,Pasig,Drive-Thru,Pares w/ Mami,Maya,Kuya Rico,3,120,360,01/07/2024,2:07:08
+TXN-01078,Elena Navarro,Taguig,Delivery,Pares w/ Rice,Food Panda,Mang Tomas,3,105,315,23/11/2024,1:42:08
+TXN-01079,Maria Navarro,Quezon City,Drive-Thru,Softdrinks,Credit Card,Ate Liza,1,30,30,22/12/2024,11:52:28
+TXN-01080,Miguel Castillo,Pasay,Dine-In,Extra Rice,Food Panda,Mang Tomas,5,15,75,11/11/2024,22:04:33
+TXN-01081,Maricel Flores,Pasig,Drive-Thru,Pares w/ Mami,Cash,Ate Liza,4,120,480,10/03/2024,23:32:51
+TXN-01082,Felix Tan,Taguig,Drive-Thru,Pares Bilao,Food Panda,Mang Ben,3,450,1350,02/05/2024,4:11:31
+TXN-01083,Rosa Cruz,Marikina,Delivery,Kikiam,GrabFood,Ate Liza,2,25,50,23/03/2024,5:17:59
+TXN-01084,Juan Aquino,Quezon City,Dine-In,Pares Bilao,GCash,Ate Maria,5,450,2250,08/01/2024,4:58:55
+TXN-01085,Sheila Tan,Mandaluyong,Drive-Thru,Extra Rice,Maya,Ate Cora,4,15,60,03/12/2024,15:37:16
+TXN-01086,Sheila Lim,Marikina,Drive-Thru,Pares Special,Maya,Ate Liza,3,150,450,25/09/2024,11:26:20
+TXN-01087,Carlos Garcia,Pasig,Dine-In,Pares w/ Rice,GrabFood,Ate Nena,2,105,210,06/01/2024,15:19:58
+TXN-01088,Bernard Torres,Marikina,Take-Out,Pares,Credit Card,Mang Rudy,2,85,170,06/07/2024,2:20:14
+TXN-01089,Dante Hernandez,Caloocan,Drive-Thru,Beef Mami,Credit Card,Mang Tomas,1,90,90,27/04/2024,2:45:28
+TXN-01090,Pedro Tan,Marikina,Drive-Thru,Pares w/ Mami,Credit Card,Ate Maria,2,120,240,16/12/2024,17:07:14
+TXN-01091,Elena Mendoza,Pasay,Drive-Thru,Pares,Cash,Ate Grace,4,85,340,15/08/2024,12:42:15
+TXN-01092,Rowena Lim,Taguig,Drive-Thru,Pares,Credit Card,Ate Cora,1,85,85,02/09/2024,1:50:45
+TXN-01093,Maria Pascual,Taguig,Drive-Thru,Pares Special,Food Panda,Ate Cora,5,150,750,23/04/2024,4:12:54
+TXN-01094,Ronnie Reyes,Mandaluyong,Dine-In,Pares Special,Credit Card,Ate Cora,4,150,600,31/03/2024,7:31:06
+TXN-01095,Miguel Chua,Marikina,Drive-Thru,Kikiam,Credit Card,Ate Liza,5,25,125,25/01/2024,21:57:41
+TXN-01096,Bernard Castillo,Taguig,Drive-Thru,Extra Rice,Cash,Kuya Rico,5,15,75,30/12/2024,21:46:59
+TXN-01097,Sofia Hernandez,Caloocan,Take-Out,Siopao,Food Panda,Ate Grace,2,35,70,01/07/2024,11:38:16
+TXN-01098,Arnold Bautista,Marikina,Drive-Thru,Pares Special,Credit Card,Ate Grace,4,150,600,21/02/2024,4:29:11
+TXN-01099,Carlos Bautista,Marikina,Dine-In,Extra Rice,GrabFood,Ate Maria,2,15,30,29/08/2024,17:59:27
+TXN-01100,Rosa Manalo,Taguig,Dine-In,Pares w/ Rice,Credit Card,Ate Maria,2,105,210,18/03/2024,17:19:39
+TXN-01101,Isabel Reyes,Quezon City,Delivery,Siopao,Maya,Ate Grace,2,35,70,22/03/2024,14:03:23
+TXN-01102,Rowena Chua,Mandaluyong,Dine-In,Pares w/ Rice,Cash,Ate Grace,2,105,210,17/11/2024,19:02:27
+TXN-01103,Elena Garcia,Mandaluyong,Take-Out,Pares Bilao,Credit Card,Mang Ben,1,450,450,28/08/2024,2:06:13
+TXN-01104,Maria Ong,Mandaluyong,Delivery,Kikiam,GCash,Mang Rudy,3,25,75,26/10/2024,1:05:04
+TXN-01105,Maria Go,Taguig,Drive-Thru,Pares Special,Cash,Ate Liza,1,150,150,01/10/2024,14:10:15
+TXN-01106,Rowena Garcia,Pasig,Dine-In,Pares Special,Food Panda,Ate Liza,5,150,750,31/10/2024,0:13:28
+TXN-01107,Carlos Go,Pasay,Take-Out,Pares w/ Rice,GrabFood,Mang Ben,1,105,105,04/12/2024,11:05:30
+TXN-01108,Lourdes Chan,Quezon City,Take-Out,Extra Rice,GrabFood,Ate Grace,5,15,75,12/07/2024,19:20:26
+TXN-01109,Rowena Mendoza,Taguig,Drive-Thru,Kikiam,Cash,Ate Nena,2,25,50,18/02/2024,0:17:20
+TXN-01110,Diego Flores,Quezon City,Delivery,Extra Rice,Maya,Kuya Joel,3,15,45,21/04/2024,14:46:51
+TXN-01111,Dante Ong,Mandaluyong,Drive-Thru,Kikiam,GCash,Kuya Rico,2,25,50,29/02/2024,3:07:08
+TXN-01112,Carla Chua,Taguig,Delivery,Pares Bilao,Cash,Ate Maria,4,450,1800,22/12/2024,18:34:01
+TXN-01113,Maricel Navarro,Quezon City,Dine-In,Pares w/ Rice,Maya,Ate Grace,1,105,105,05/10/2024,22:45:23
+TXN-01114,Maria Aquino,Pasig,Dine-In,Pares Bilao,GrabFood,Kuya Rico,2,450,900,17/06/2024,19:50:48
+TXN-01115,Ronnie Sy,Marikina,Delivery,Pares Special,Credit Card,Kuya Joel,1,150,150,02/09/2024,13:00:32
+TXN-01116,Lourdes Villanueva,Pasay,Dine-In,Softdrinks,Maya,Mang Rudy,3,30,90,07/10/2024,11:20:35
+TXN-01117,Eduardo Hernandez,Marikina,Take-Out,Pares Special,Food Panda,Ate Cora,2,150,300,29/09/2024,5:13:23
+TXN-01118,Sofia Chua,Pasig,Drive-Thru,Pares Special,GCash,Mang Ben,4,150,600,28/09/2024,2:54:02
+TXN-01119,Ramon Aquino,Marikina,Take-Out,Pares w/ Mami,Food Panda,Mang Rudy,1,120,120,27/07/2024,23:14:35
+TXN-01120,Diego Soriano,Pasay,Delivery,Siopao,GrabFood,Kuya Rico,2,35,70,06/02/2024,7:08:27
+TXN-01121,Maricel Soriano,Mandaluyong,Delivery,Pares,GCash,Mang Ben,1,85,85,12/12/2024,0:22:39
+TXN-01122,Lourdes Reyes,Pasig,Delivery,Pares Bilao,Maya,Mang Rudy,5,450,2250,13/02/2024,3:23:35
+TXN-01123,Dante Salazar,Quezon City,Drive-Thru,Kikiam,Maya,Ate Cora,1,25,25,19/01/2024,18:54:09
+TXN-01124,Elena Sy,Marikina,Take-Out,Pares,Maya,Mang Ben,4,85,340,11/05/2024,21:31:31
+TXN-01125,Pedro Lim,Taguig,Take-Out,Siopao,Cash,Ate Grace,5,35,175,18/09/2024,9:32:14
+TXN-01126,Efren Ong,Pasay,Drive-Thru,Softdrinks,Cash,Kuya Rico,5,30,150,16/03/2024,0:44:42
+TXN-01127,Jose Reyes,Taguig,Take-Out,Pares Bilao,Credit Card,Ate Nena,4,450,1800,02/02/2024,1:48:10
+TXN-01128,Sheila Navarro,Taguig,Drive-Thru,Extra Rice,Maya,Ate Cora,1,15,15,23/05/2024,16:04:17
+TXN-01129,Ronnie Go,Taguig,Drive-Thru,Extra Rice,GCash,Kuya Rico,4,15,60,20/06/2024,3:50:32
+TXN-01130,Ronnie Hernandez,Caloocan,Dine-In,Softdrinks,GrabFood,Ate Nena,2,30,60,07/07/2024,12:19:54
+TXN-01131,Lourdes Flores,Mandaluyong,Delivery,Extra Rice,Cash,Ate Cora,4,15,60,13/01/2024,21:55:22
+TXN-01132,Sofia Aguilar,Pasay,Dine-In,Pares Bilao,Food Panda,Kuya Rico,1,450,450,17/02/2024,4:33:24
+TXN-01133,Sofia Bautista,Pasay,Drive-Thru,Pares w/ Mami,Cash,Kuya Rico,3,120,360,28/04/2024,16:06:11
+TXN-01134,Maria Go,Pasay,Delivery,Pares w/ Rice,GCash,Kuya Rico,5,105,525,13/06/2024,1:03:35
+TXN-01135,Isabel Castillo,Quezon City,Dine-In,Extra Rice,Credit Card,Ate Maria,1,15,15,17/02/2024,18:10:43
+TXN-01136,Marco Chua,Pasay,Drive-Thru,Pares Special,Credit Card,Ate Cora,3,150,450,07/08/2024,23:18:08
+TXN-01137,Bernard Hernandez,Pasig,Drive-Thru,Pares w/ Rice,GrabFood,Ate Maria,2,105,210,15/07/2024,6:44:24
+TXN-01138,Maricel Manalo,Marikina,Drive-Thru,Pares w/ Rice,Credit Card,Ate Nena,3,105,315,04/02/2024,22:28:33
+TXN-01139,Maria Domingo,Taguig,Delivery,Pares Bilao,GrabFood,Ate Liza,3,450,1350,29/07/2024,8:26:01
+TXN-01140,Bernard Sy,Pasig,Delivery,Pares w/ Rice,Food Panda,Ate Liza,1,105,105,10/08/2024,9:22:40
+TXN-01141,Clara Soriano,Mandaluyong,Dine-In,Softdrinks,Food Panda,Mang Rudy,1,30,30,15/03/2024,23:32:49
+TXN-01142,Arnold Santos,Quezon City,Take-Out,Beef Mami,Cash,Mang Ben,4,90,360,14/07/2024,10:55:59
+TXN-01143,Ronnie Co,Mandaluyong,Drive-Thru,Beef Mami,Cash,Mang Rudy,2,90,180,18/11/2024,11:16:35
+TXN-01144,Felix Reyes,Taguig,Dine-In,Pares Special,Maya,Kuya Joel,3,150,450,05/06/2024,7:01:39
+TXN-01145,Rowena Navarro,Pasay,Drive-Thru,Pares w/ Rice,Maya,Ate Liza,4,105,420,10/01/2024,14:13:36
+TXN-01146,Rosa Bautista,Caloocan,Take-Out,Pares w/ Mami,Maya,Ate Liza,1,120,120,29/07/2024,15:44:55
+TXN-01147,Sheila Flores,Quezon City,Delivery,Pares w/ Rice,GCash,Mang Tomas,3,105,315,07/06/2024,10:05:29
+TXN-01148,Ana Villanueva,Caloocan,Drive-Thru,Pares,Maya,Mang Ben,3,85,255,31/05/2024,16:30:05
+TXN-01149,Carlos Lopez,Pasig,Take-Out,Pares Bilao,Credit Card,Mang Rudy,1,450,450,21/01/2024,9:32:20
+TXN-01150,Miguel Reyes,Pasay,Drive-Thru,Softdrinks,Food Panda,Kuya Joel,4,30,120,14/02/2024,22:38:10
+TXN-01151,Carla Salazar,Caloocan,Dine-In,Pares w/ Mami,Maya,Mang Rudy,4,120,480,12/01/2024,11:25:39
+TXN-01152,Dante Soriano,Marikina,Take-Out,Pares Special,Maya,Ate Cora,1,150,150,05/04/2024,21:49:56
+TXN-01153,Rowena Salazar,Mandaluyong,Take-Out,Pares Bilao,GCash,Ate Grace,4,450,1800,02/02/2024,20:04:57
+TXN-01154,Elena Soriano,Taguig,Drive-Thru,Softdrinks,Cash,Mang Tomas,2,30,60,30/10/2024,22:59:19
+TXN-01155,Bernard Flores,Quezon City,Dine-In,Extra Rice,Credit Card,Mang Ben,5,15,75,22/04/2024,14:00:01
+TXN-01156,Sheila Aquino,Pasay,Take-Out,Pares Special,Food Panda,Mang Rudy,3,150,450,22/11/2024,6:35:33
+TXN-01157,Lourdes Soriano,Mandaluyong,Dine-In,Siopao,Maya,Ate Liza,1,35,35,03/03/2024,22:30:32
+TXN-01158,Pedro Tan,Mandaluyong,Delivery,Pares Bilao,Credit Card,Ate Nena,1,450,450,18/11/2024,18:48:12
+TXN-01159,Ramon Chua,Marikina,Delivery,Pares Special,GrabFood,Mang Ben,5,150,750,07/11/2024,17:42:32
+TXN-01160,Sheila Villanueva,Pasay,Take-Out,Extra Rice,Credit Card,Ate Cora,3,15,45,05/04/2024,18:13:03
+TXN-01161,Ronnie Torres,Marikina,Dine-In,Kikiam,Food Panda,Ate Maria,1,25,25,21/12/2024,5:16:02
+TXN-01162,Rosa Dela Cruz,Mandaluyong,Drive-Thru,Pares,Credit Card,Mang Rudy,1,85,85,18/09/2024,12:04:41
+TXN-01163,Juan Chua,Pasig,Drive-Thru,Pares w/ Mami,GrabFood,Ate Liza,1,120,120,28/07/2024,10:34:32
+TXN-01164,Clara Castillo,Taguig,Take-Out,Kikiam,GrabFood,Mang Tomas,4,25,100,17/11/2024,14:32:59
+TXN-01165,Gina Mendoza,Taguig,Dine-In,Pares w/ Mami,GCash,Mang Tomas,4,120,480,24/05/2024,3:07:47
+TXN-01166,Jose Co,Mandaluyong,Delivery,Siopao,GrabFood,Ate Nena,3,35,105,15/03/2024,15:01:05
+TXN-01167,Maria Ramos,Taguig,Take-Out,Beef Mami,Cash,Ate Nena,4,90,360,21/05/2024,5:23:51
+TXN-01168,Miguel Aguilar,Mandaluyong,Drive-Thru,Pares Bilao,GCash,Mang Rudy,1,450,450,04/12/2024,2:12:25
+TXN-01169,Sheila Manalo,Mandaluyong,Take-Out,Beef Mami,Cash,Ate Cora,5,90,450,18/09/2024,7:07:48
+TXN-01170,Miguel Go,Mandaluyong,Take-Out,Pares w/ Rice,Food Panda,Mang Ben,1,105,105,19/02/2024,17:44:31
+TXN-01171,Sheila Soriano,Mandaluyong,Delivery,Beef Mami,GrabFood,Mang Rudy,1,90,90,26/09/2024,9:05:45
+TXN-01172,Carla Salazar,Marikina,Dine-In,Extra Rice,Maya,Kuya Joel,1,15,15,30/12/2024,11:46:18
+TXN-01173,Sheila Navarro,Taguig,Drive-Thru,Pares Bilao,Maya,Mang Rudy,3,450,1350,17/02/2024,12:29:28
+TXN-01174,Miguel Go,Taguig,Drive-Thru,Pares,Maya,Mang Tomas,2,85,170,19/01/2024,11:44:32
+TXN-01175,Jose Chua,Mandaluyong,Dine-In,Pares Bilao,GrabFood,Ate Nena,2,450,900,10/05/2024,5:41:03
+TXN-01176,Elena Mendoza,Caloocan,Delivery,Pares Bilao,Maya,Ate Liza,1,450,450,22/12/2024,9:00:53
+TXN-01177,Carla Sy,Quezon City,Delivery,Pares w/ Mami,Maya,Ate Nena,1,120,120,05/07/2024,15:36:40
+TXN-01178,Ramon Co,Quezon City,Delivery,Pares w/ Mami,Food Panda,Ate Nena,4,120,480,02/04/2024,19:40:07
+TXN-01179,Marco Ong,Quezon City,Drive-Thru,Pares w/ Mami,Food Panda,Ate Liza,5,120,600,28/08/2024,20:46:43
+TXN-01180,Maria Aquino,Pasay,Dine-In,Pares w/ Mami,GCash,Mang Tomas,1,120,120,22/12/2024,6:23:50
+TXN-01181,Clara Salazar,Taguig,Dine-In,Extra Rice,Cash,Mang Tomas,1,15,15,27/04/2024,7:54:50
+TXN-01182,Rowena Aquino,Taguig,Dine-In,Softdrinks,Food Panda,Kuya Joel,1,30,30,24/04/2024,18:49:24
+TXN-01183,Sheila Manalo,Quezon City,Drive-Thru,Beef Mami,Credit Card,Ate Maria,5,90,450,02/11/2024,1:47:49
+TXN-01184,Ana Villanueva,Marikina,Dine-In,Pares Bilao,Credit Card,Mang Rudy,5,450,2250,28/08/2024,17:38:49
+TXN-01185,Ana Garcia,Quezon City,Dine-In,Kikiam,Food Panda,Ate Nena,5,25,125,16/03/2024,0:03:21
+TXN-01186,Diego Ramos,Pasay,Drive-Thru,Pares Special,Credit Card,Ate Cora,2,150,300,04/09/2024,18:39:38
+TXN-01187,Pedro Sy,Quezon City,Dine-In,Extra Rice,GCash,Mang Ben,2,15,30,04/04/2024,16:20:43
+TXN-01188,Bernard Ong,Pasay,Delivery,Pares Special,Food Panda,Mang Rudy,4,150,600,18/07/2024,12:40:42
+TXN-01189,Luisa Manalo,Pasay,Delivery,Pares w/ Rice,Maya,Mang Tomas,2,105,210,01/07/2024,14:16:43
+TXN-01190,Sheila Torres,Quezon City,Take-Out,Softdrinks,Food Panda,Mang Rudy,5,30,150,12/09/2024,15:59:31
+TXN-01191,Carlos Mendoza,Marikina,Take-Out,Pares,Cash,Ate Grace,4,85,340,13/05/2024,18:35:54
+TXN-01192,Ronnie Hernandez,Mandaluyong,Delivery,Beef Mami,Food Panda,Ate Cora,4,90,360,27/09/2024,1:50:01
+TXN-01193,Carla Villanueva,Caloocan,Dine-In,Kikiam,Credit Card,Mang Tomas,5,25,125,26/04/2024,14:46:07
+TXN-01194,Juan Salazar,Caloocan,Take-Out,Extra Rice,Credit Card,Ate Cora,2,15,30,23/12/2024,12:35:20
+TXN-01195,Lourdes Ong,Pasig,Delivery,Beef Mami,GrabFood,Kuya Joel,2,90,180,05/07/2024,22:52:45
+TXN-01196,Efren Santos,Pasay,Dine-In,Beef Mami,Cash,Ate Grace,4,90,360,12/03/2024,19:16:59
+TXN-01197,Pedro Bautista,Taguig,Take-Out,Pares,GrabFood,Ate Cora,5,85,425,14/02/2024,23:38:31
+TXN-01198,Carlos Mendoza,Pasay,Take-Out,Kikiam,GCash,Mang Ben,1,25,25,12/01/2024,18:41:22
+TXN-01199,Isabel Lopez,Caloocan,Take-Out,Pares w/ Rice,Cash,Kuya Rico,3,105,315,25/11/2024,9:35:28
+TXN-01200,Efren Domingo,Caloocan,Drive-Thru,Siopao,GrabFood,Ate Liza,1,35,35,09/01/2024,9:40:33
